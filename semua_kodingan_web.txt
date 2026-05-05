@@ -1,0 +1,4420 @@
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\index.html 
+============================== 
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>rasya-portfolio</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+ 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\node_modules\react-vertical-timeline-component\style.css 
+============================== 
+@import "src/VerticalTimeline.css";
+@import "src/VerticalTimelineElement.css"; 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\node_modules\react-vertical-timeline-component\style.min.css 
+============================== 
+.vertical-timeline *{box-sizing:border-box}.vertical-timeline{width:95%;max-width:1170px;margin:0 auto;position:relative;padding:2em 0}.vertical-timeline::after{content:'';display:table;clear:both}.vertical-timeline::before{content:'';position:absolute;top:0;left:18px;height:100%;width:4px;background:var(--line-color)}.vertical-timeline.vertical-timeline--one-column-right::before{right:18px;left:unset}@media only screen and (min-width:1170px){.vertical-timeline.vertical-timeline--two-columns{width:90%}.vertical-timeline.vertical-timeline--two-columns:before{left:50%;margin-left:-2px}}.vertical-timeline-element{position:relative;margin:2em 0}.vertical-timeline-element>div{min-height:1px}.vertical-timeline-element:after{content:"";display:table;clear:both}.vertical-timeline-element:first-child{margin-top:0}.vertical-timeline-element:last-child{margin-bottom:0}@media only screen and (min-width:1170px){.vertical-timeline-element{margin:4em 0}.vertical-timeline-element:first-child{margin-top:0}.vertical-timeline-element:last-child{margin-bottom:0}}.vertical-timeline-element-icon{position:absolute;top:0;left:0;width:40px;height:40px;border-radius:50%}.vertical-timeline-element-icon.shadow-size-small{box-shadow:0 0 0 2px #fff,inset 0 1px 0 rgba(0,0,0,.08),0 2px 0 4px rgba(0,0,0,.05)}.vertical-timeline-element-icon.shadow-size-medium{box-shadow:0 0 0 3px #fff,inset 0 2px 0 rgba(0,0,0,.08),0 3px 0 5px rgba(0,0,0,.05)}.vertical-timeline-element-icon.shadow-size-large{box-shadow:0 0 0 4px #fff,inset 0 2px 0 rgba(0,0,0,.08),0 4px 0 6px rgba(0,0,0,.05)}.vertical-timeline--one-column-right .vertical-timeline-element-icon{right:0;left:unset}.vertical-timeline-element-icon svg{display:block;width:24px;height:24px;position:relative;left:50%;top:50%;margin-left:-12px;margin-top:-12px}@media only screen and (min-width:1170px){.vertical-timeline--two-columns .vertical-timeline-element-icon{width:60px;height:60px;left:50%;margin-left:-30px}}.vertical-timeline-element-icon{-webkit-transform:translateZ(0);-webkit-backface-visibility:hidden}.vertical-timeline--animate .vertical-timeline-element-icon.is-hidden{visibility:hidden}.vertical-timeline--animate .vertical-timeline-element-icon.bounce-in{visibility:visible;-webkit-animation:cd-bounce-1 .6s;-moz-animation:cd-bounce-1 .6s;animation:cd-bounce-1 .6s}@-webkit-keyframes cd-bounce-1{0%{opacity:0;-webkit-transform:scale(.5)}60%{opacity:1;-webkit-transform:scale(1.2)}100%{-webkit-transform:scale(1)}}@-moz-keyframes cd-bounce-1{0%{opacity:0;-moz-transform:scale(.5)}60%{opacity:1;-moz-transform:scale(1.2)}100%{-moz-transform:scale(1)}}@keyframes cd-bounce-1{0%{opacity:0;-webkit-transform:scale(.5);-moz-transform:scale(.5);-ms-transform:scale(.5);-o-transform:scale(.5);transform:scale(.5)}60%{opacity:1;-webkit-transform:scale(1.2);-moz-transform:scale(1.2);-ms-transform:scale(1.2);-o-transform:scale(1.2);transform:scale(1.2)}100%{-webkit-transform:scale(1);-moz-transform:scale(1);-ms-transform:scale(1);-o-transform:scale(1);transform:scale(1)}}.vertical-timeline-element-content{position:relative;margin-left:60px;background:#fff;border-radius:.25em;padding:1em;box-shadow:0 3px 0 #ddd}.vertical-timeline--one-column-right .vertical-timeline-element-content{margin-right:60px;margin-left:unset}.vertical-timeline-element--no-children .vertical-timeline-element-content{background:0 0;box-shadow:none}.vertical-timeline-element-content:after{content:"";display:table;clear:both}.vertical-timeline-element-content h2{color:#303e49}.vertical-timeline-element-content .vertical-timeline-element-date,.vertical-timeline-element-content p{font-size:13px;font-size:.8125rem;font-weight:500}.vertical-timeline-element-content .vertical-timeline-element-date{display:inline-block}.vertical-timeline-element-content p{margin:1em 0 0;line-height:1.6}.vertical-timeline-element-title{margin:0}.vertical-timeline-element-subtitle{margin:0}.vertical-timeline-element-content .vertical-timeline-element-date{float:left;padding:.8em 0;opacity:.7}.vertical-timeline-element-content-arrow{content:'';position:absolute;top:16px;right:100%;height:0;width:0;border:7px solid transparent;border-right:7px solid #fff}.vertical-timeline--one-column-right .vertical-timeline-element-content-arrow{content:'';position:absolute;top:16px;right:unset;left:100%;height:0;width:0;border:7px solid transparent;border-left:7px solid #fff}.vertical-timeline--one-column-right .vertical-timeline-element-content::before{left:100%;border-left:7px solid #fff;border-right:unset}.vertical-timeline-element--no-children .vertical-timeline-element-content::before{display:none}.vertical-timeline-element--no-children .vertical-timeline-element-content-arrow{display:none}@media only screen and (min-width:768px){.vertical-timeline-element-content h2{font-size:20px;font-size:1.25rem}.vertical-timeline-element-content p{font-size:16px;font-size:1rem}.vertical-timeline-element-content .vertical-timeline-element-date{font-size:14px;font-size:.875rem}}@media only screen and (min-width:1170px){.vertical-timeline--two-columns .vertical-timeline-element-content{margin-left:0;padding:1.5em;width:44%}.vertical-timeline--two-columns .vertical-timeline-element-content-arrow{top:24px;left:100%;transform:rotate(180deg)}.vertical-timeline--two-columns .vertical-timeline-element-content .vertical-timeline-element-date{position:absolute;width:100%;left:124%;top:6px;font-size:16px;font-size:1rem}.vertical-timeline--two-columns .vertical-timeline-element.vertical-timeline-element--right .vertical-timeline-element-content,.vertical-timeline--two-columns .vertical-timeline-element:nth-child(2n):not(.vertical-timeline-element--left) .vertical-timeline-element-content{float:right}.vertical-timeline--two-columns .vertical-timeline-element.vertical-timeline-element--right .vertical-timeline-element-content-arrow,.vertical-timeline--two-columns .vertical-timeline-element:nth-child(2n):not(.vertical-timeline-element--left) .vertical-timeline-element-content-arrow{top:24px;left:auto;right:100%;transform:rotate(0)}.vertical-timeline--one-column-right .vertical-timeline-element.vertical-timeline-element--right .vertical-timeline-element-content-arrow,.vertical-timeline--one-column-right .vertical-timeline-element:nth-child(2n):not(.vertical-timeline-element--left) .vertical-timeline-element-content-arrow{top:24px;left:100%;right:auto;transform:rotate(0)}.vertical-timeline--two-columns .vertical-timeline-element.vertical-timeline-element--right .vertical-timeline-element-content .vertical-timeline-element-date,.vertical-timeline--two-columns .vertical-timeline-element:nth-child(2n):not(.vertical-timeline-element--left) .vertical-timeline-element-content .vertical-timeline-element-date{left:auto;right:124%;text-align:right}}.vertical-timeline--animate .vertical-timeline-element-content.is-hidden{visibility:hidden}.vertical-timeline--animate .vertical-timeline-element-content.bounce-in{visibility:visible;-webkit-animation:cd-bounce-2 .6s;-moz-animation:cd-bounce-2 .6s;animation:cd-bounce-2 .6s}@media only screen and (min-width:1170px){.vertical-timeline--two-columns.vertical-timeline--animate .vertical-timeline-element.vertical-timeline-element--right .vertical-timeline-element-content.bounce-in,.vertical-timeline--two-columns.vertical-timeline--animate .vertical-timeline-element:nth-child(2n):not(.vertical-timeline-element--left) .vertical-timeline-element-content.bounce-in{-webkit-animation:cd-bounce-2-inverse .6s;-moz-animation:cd-bounce-2-inverse .6s;animation:cd-bounce-2-inverse .6s}}@media only screen and (max-width:1169px){.vertical-timeline--animate .vertical-timeline-element-content.bounce-in{visibility:visible;-webkit-animation:cd-bounce-2-inverse .6s;-moz-animation:cd-bounce-2-inverse .6s;animation:cd-bounce-2-inverse .6s}}@-webkit-keyframes cd-bounce-2{0%{opacity:0;-webkit-transform:translateX(-100px)}60%{opacity:1;-webkit-transform:translateX(20px)}100%{-webkit-transform:translateX(0)}}@-moz-keyframes cd-bounce-2{0%{opacity:0;-moz-transform:translateX(-100px)}60%{opacity:1;-moz-transform:translateX(20px)}100%{-moz-transform:translateX(0)}}@keyframes cd-bounce-2{0%{opacity:0;-webkit-transform:translateX(-100px);-moz-transform:translateX(-100px);-ms-transform:translateX(-100px);-o-transform:translateX(-100px);transform:translateX(-100px)}60%{opacity:1;-webkit-transform:translateX(20px);-moz-transform:translateX(20px);-ms-transform:translateX(20px);-o-transform:translateX(20px);transform:translateX(20px)}100%{-webkit-transform:translateX(0);-moz-transform:translateX(0);-ms-transform:translateX(0);-o-transform:translateX(0);transform:translateX(0)}}@-webkit-keyframes cd-bounce-2-inverse{0%{opacity:0;-webkit-transform:translateX(100px)}60%{opacity:1;-webkit-transform:translateX(-20px)}100%{-webkit-transform:translateX(0)}}@-moz-keyframes cd-bounce-2-inverse{0%{opacity:0;-moz-transform:translateX(100px)}60%{opacity:1;-moz-transform:translateX(-20px)}100%{-moz-transform:translateX(0)}}@keyframes cd-bounce-2-inverse{0%{opacity:0;-webkit-transform:translateX(100px);-moz-transform:translateX(100px);-ms-transform:translateX(100px);-o-transform:translateX(100px);transform:translateX(100px)}60%{opacity:1;-webkit-transform:translateX(-20px);-moz-transform:translateX(-20px);-ms-transform:translateX(-20px);-o-transform:translateX(-20px);transform:translateX(-20px)}100%{-webkit-transform:translateX(0);-moz-transform:translateX(0);-ms-transform:translateX(0);-o-transform:translateX(0);transform:translateX(0)}} 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\node_modules\react-vertical-timeline-component\src\VerticalTimeline.css 
+============================== 
+.vertical-timeline * {
+  box-sizing: border-box;
+}
+
+.vertical-timeline {
+  width: 95%;
+  max-width: 1170px;
+  margin: 0 auto;
+  position: relative;
+  padding: 2em 0;
+}
+.vertical-timeline::after {
+  /* clearfix */
+  content: '';
+  display: table;
+  clear: both;
+}
+
+.vertical-timeline::before {
+  /* this is the vertical line */
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 18px;
+  height: 100%;
+  width: 4px;
+  background: var(--line-color);
+}
+
+.vertical-timeline.vertical-timeline--one-column-right::before {
+  right: 18px;
+  left: unset;
+}
+
+@media only screen and (min-width: 1170px) {
+  .vertical-timeline.vertical-timeline--two-columns {
+    width: 90%;
+  }
+  .vertical-timeline.vertical-timeline--two-columns:before {
+    left: 50%;
+    margin-left: -2px;
+  }
+}
+ 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\node_modules\react-vertical-timeline-component\src\VerticalTimelineElement.css 
+============================== 
+.vertical-timeline-element {
+  position: relative;
+  margin: 2em 0;
+}
+.vertical-timeline-element > div {
+  min-height: 1px;
+}
+.vertical-timeline-element:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+.vertical-timeline-element:first-child {
+  margin-top: 0;
+}
+.vertical-timeline-element:last-child {
+  margin-bottom: 0;
+}
+@media only screen and (min-width: 1170px) {
+  .vertical-timeline-element {
+    margin: 4em 0;
+  }
+  .vertical-timeline-element:first-child {
+    margin-top: 0;
+  }
+  .vertical-timeline-element:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.vertical-timeline-element-icon {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+.vertical-timeline-element-icon.shadow-size-small {
+  box-shadow: 0 0 0 2px white, inset 0 1px 0 rgba(0, 0, 0, 0.08), 0 2px 0 4px rgba(0, 0, 0, 0.05);
+}
+
+.vertical-timeline-element-icon.shadow-size-medium {
+  box-shadow: 0 0 0 3px white, inset 0 2px 0 rgba(0, 0, 0, 0.08), 0 3px 0 5px rgba(0, 0, 0, 0.05);
+}
+
+.vertical-timeline-element-icon.shadow-size-large {
+  box-shadow: 0 0 0 4px white, inset 0 2px 0 rgba(0, 0, 0, 0.08), 0 4px 0 6px rgba(0, 0, 0, 0.05);
+}
+.vertical-timeline--one-column-right .vertical-timeline-element-icon {
+  right: 0;
+  left: unset;
+}
+
+.vertical-timeline-element-icon svg {
+  display: block;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  left: 50%;
+  top: 50%;
+  margin-left: -12px;
+  margin-top: -12px;
+}
+
+@media only screen and (min-width: 1170px) {
+  .vertical-timeline--two-columns .vertical-timeline-element-icon {
+    width: 60px;
+    height: 60px;
+    left: 50%;
+    margin-left: -30px;
+  }
+}
+
+/* Icon animations */
+.vertical-timeline-element-icon {
+  /* Force Hardware Acceleration in WebKit */
+  -webkit-transform: translateZ(0);
+  -webkit-backface-visibility: hidden;
+}
+.vertical-timeline--animate .vertical-timeline-element-icon.is-hidden {
+  visibility: hidden;
+}
+.vertical-timeline--animate .vertical-timeline-element-icon.bounce-in {
+  visibility: visible;
+  -webkit-animation: cd-bounce-1 0.6s;
+  -moz-animation: cd-bounce-1 0.6s;
+  animation: cd-bounce-1 0.6s;
+}
+
+@-webkit-keyframes cd-bounce-1 {
+  0% {
+    opacity: 0;
+    -webkit-transform: scale(0.5);
+  }
+
+  60% {
+    opacity: 1;
+    -webkit-transform: scale(1.2);
+  }
+
+  100% {
+    -webkit-transform: scale(1);
+  }
+}
+@-moz-keyframes cd-bounce-1 {
+  0% {
+    opacity: 0;
+    -moz-transform: scale(0.5);
+  }
+
+  60% {
+    opacity: 1;
+    -moz-transform: scale(1.2);
+  }
+
+  100% {
+    -moz-transform: scale(1);
+  }
+}
+@keyframes cd-bounce-1 {
+  0% {
+    opacity: 0;
+    -webkit-transform: scale(0.5);
+    -moz-transform: scale(0.5);
+    -ms-transform: scale(0.5);
+    -o-transform: scale(0.5);
+    transform: scale(0.5);
+  }
+
+  60% {
+    opacity: 1;
+    -webkit-transform: scale(1.2);
+    -moz-transform: scale(1.2);
+    -ms-transform: scale(1.2);
+    -o-transform: scale(1.2);
+    transform: scale(1.2);
+  }
+
+  100% {
+    -webkit-transform: scale(1);
+    -moz-transform: scale(1);
+    -ms-transform: scale(1);
+    -o-transform: scale(1);
+    transform: scale(1);
+  }
+}
+.vertical-timeline-element-content {
+  position: relative;
+  margin-left: 60px;
+  background: white;
+  border-radius: 0.25em;
+  padding: 1em;
+  box-shadow: 0 3px 0 #ddd;
+}
+
+.vertical-timeline--one-column-right .vertical-timeline-element-content {
+  margin-right: 60px;
+  margin-left: unset;
+}
+
+.vertical-timeline-element--no-children .vertical-timeline-element-content {
+  background: transparent;
+  box-shadow: none;
+}
+.vertical-timeline-element-content:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+.vertical-timeline-element-content h2 {
+  color: #303e49;
+}
+.vertical-timeline-element-content p, .vertical-timeline-element-content .vertical-timeline-element-date {
+  font-size: 13px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+.vertical-timeline-element-content .vertical-timeline-element-date {
+  display: inline-block;
+}
+.vertical-timeline-element-content p {
+  margin: 1em 0 0;
+  line-height: 1.6;
+}
+
+.vertical-timeline-element-title {
+  margin: 0;
+}
+
+.vertical-timeline-element-subtitle {
+  margin: 0;
+}
+
+.vertical-timeline-element-content .vertical-timeline-element-date {
+  float: left;
+  padding: .8em 0;
+  opacity: .7;
+}
+.vertical-timeline-element-content-arrow {
+  content: '';
+  position: absolute;
+  top: 16px;
+  right: 100%;
+  height: 0;
+  width: 0;
+  border: 7px solid transparent;
+  border-right: 7px solid white;
+
+}
+
+.vertical-timeline--one-column-right .vertical-timeline-element-content-arrow {
+  content: '';
+  position: absolute;
+  top: 16px;
+  right: unset;
+  left: 100%;
+  height: 0;
+  width: 0;
+  border: 7px solid transparent;
+  border-left: 7px solid white;
+}
+
+.vertical-timeline--one-column-right .vertical-timeline-element-content::before {
+  left: 100%;
+  border-left: 7px solid white;
+  border-right: unset;
+}
+
+.vertical-timeline-element--no-children .vertical-timeline-element-content::before {
+  display: none;
+}
+
+.vertical-timeline-element--no-children .vertical-timeline-element-content-arrow {
+  display: none;
+}
+
+@media only screen and (min-width: 768px) {
+  .vertical-timeline-element-content h2 {
+    font-size: 20px;
+    font-size: 1.25rem;
+  }
+  .vertical-timeline-element-content p {
+    font-size: 16px;
+    font-size: 1rem;
+  }
+  .vertical-timeline-element-content .vertical-timeline-element-date {
+    font-size: 14px;
+    font-size: 0.875rem;
+  }
+}
+@media only screen and (min-width: 1170px) {
+  .vertical-timeline--two-columns .vertical-timeline-element-content {
+    margin-left: 0;
+    padding: 1.5em;
+    width: 44%;
+  }
+  .vertical-timeline--two-columns .vertical-timeline-element-content-arrow {
+    top: 24px;
+    left: 100%;
+    transform: rotate(180deg);
+  }
+
+  .vertical-timeline--two-columns .vertical-timeline-element-content .vertical-timeline-element-date {
+    position: absolute;
+    width: 100%;
+    left: 124%;
+    top: 6px;
+    font-size: 16px;
+    font-size: 1rem;
+  }
+
+  .vertical-timeline--two-columns .vertical-timeline-element:nth-child(even):not(.vertical-timeline-element--left) .vertical-timeline-element-content,
+  .vertical-timeline--two-columns .vertical-timeline-element.vertical-timeline-element--right .vertical-timeline-element-content {
+    float: right;
+  }
+  .vertical-timeline--two-columns .vertical-timeline-element:nth-child(even):not(.vertical-timeline-element--left) .vertical-timeline-element-content-arrow,
+  .vertical-timeline--two-columns .vertical-timeline-element.vertical-timeline-element--right .vertical-timeline-element-content-arrow {
+    top: 24px;
+    left: auto;
+    right: 100%;
+    transform: rotate(0deg);
+  }
+
+  .vertical-timeline--one-column-right .vertical-timeline-element:nth-child(even):not(.vertical-timeline-element--left) .vertical-timeline-element-content-arrow,
+  .vertical-timeline--one-column-right .vertical-timeline-element.vertical-timeline-element--right .vertical-timeline-element-content-arrow {
+    top: 24px;
+    left: 100%;
+    right: auto;
+    transform: rotate(0deg);
+  }
+
+  .vertical-timeline--two-columns .vertical-timeline-element:nth-child(even):not(.vertical-timeline-element--left) .vertical-timeline-element-content .vertical-timeline-element-date,
+  .vertical-timeline--two-columns .vertical-timeline-element.vertical-timeline-element--right .vertical-timeline-element-content .vertical-timeline-element-date {
+    left: auto;
+    right: 124%;
+    text-align: right;
+  }
+}
+
+/* Box animations */
+.vertical-timeline--animate .vertical-timeline-element-content.is-hidden {
+  visibility: hidden;
+}
+.vertical-timeline--animate .vertical-timeline-element-content.bounce-in {
+  visibility: visible;
+  -webkit-animation: cd-bounce-2 0.6s;
+  -moz-animation: cd-bounce-2 0.6s;
+  animation: cd-bounce-2 0.6s;
+}
+
+@media only screen and (min-width: 1170px) {
+  /* inverse bounce effect on even content blocks */
+  .vertical-timeline--two-columns.vertical-timeline--animate .vertical-timeline-element:nth-child(even):not(.vertical-timeline-element--left) .vertical-timeline-element-content.bounce-in,
+  .vertical-timeline--two-columns.vertical-timeline--animate .vertical-timeline-element.vertical-timeline-element--right .vertical-timeline-element-content.bounce-in {
+    -webkit-animation: cd-bounce-2-inverse 0.6s;
+    -moz-animation: cd-bounce-2-inverse 0.6s;
+    animation: cd-bounce-2-inverse 0.6s;
+  }
+}
+
+@media only screen and (max-width: 1169px) {
+  .vertical-timeline--animate .vertical-timeline-element-content.bounce-in {
+    visibility: visible;
+    -webkit-animation: cd-bounce-2-inverse 0.6s;
+    -moz-animation: cd-bounce-2-inverse 0.6s;
+    animation: cd-bounce-2-inverse 0.6s;
+  }
+}
+
+@-webkit-keyframes cd-bounce-2 {
+  0% {
+    opacity: 0;
+    -webkit-transform: translateX(-100px);
+  }
+
+  60% {
+    opacity: 1;
+    -webkit-transform: translateX(20px);
+  }
+
+  100% {
+    -webkit-transform: translateX(0);
+  }
+}
+@-moz-keyframes cd-bounce-2 {
+  0% {
+    opacity: 0;
+    -moz-transform: translateX(-100px);
+  }
+
+  60% {
+    opacity: 1;
+    -moz-transform: translateX(20px);
+  }
+
+  100% {
+    -moz-transform: translateX(0);
+  }
+}
+@keyframes cd-bounce-2 {
+  0% {
+    opacity: 0;
+    -webkit-transform: translateX(-100px);
+    -moz-transform: translateX(-100px);
+    -ms-transform: translateX(-100px);
+    -o-transform: translateX(-100px);
+    transform: translateX(-100px);
+  }
+
+  60% {
+    opacity: 1;
+    -webkit-transform: translateX(20px);
+    -moz-transform: translateX(20px);
+    -ms-transform: translateX(20px);
+    -o-transform: translateX(20px);
+    transform: translateX(20px);
+  }
+
+  100% {
+    -webkit-transform: translateX(0);
+    -moz-transform: translateX(0);
+    -ms-transform: translateX(0);
+    -o-transform: translateX(0);
+    transform: translateX(0);
+  }
+}
+@-webkit-keyframes cd-bounce-2-inverse {
+  0% {
+    opacity: 0;
+    -webkit-transform: translateX(100px);
+  }
+
+  60% {
+    opacity: 1;
+    -webkit-transform: translateX(-20px);
+  }
+
+  100% {
+    -webkit-transform: translateX(0);
+  }
+}
+@-moz-keyframes cd-bounce-2-inverse {
+  0% {
+    opacity: 0;
+    -moz-transform: translateX(100px);
+  }
+
+  60% {
+    opacity: 1;
+    -moz-transform: translateX(-20px);
+  }
+
+  100% {
+    -moz-transform: translateX(0);
+  }
+}
+@keyframes cd-bounce-2-inverse {
+  0% {
+    opacity: 0;
+    -webkit-transform: translateX(100px);
+    -moz-transform: translateX(100px);
+    -ms-transform: translateX(100px);
+    -o-transform: translateX(100px);
+    transform: translateX(100px);
+  }
+
+  60% {
+    opacity: 1;
+    -webkit-transform: translateX(-20px);
+    -moz-transform: translateX(-20px);
+    -ms-transform: translateX(-20px);
+    -o-transform: translateX(-20px);
+    transform: translateX(-20px);
+  }
+
+  100% {
+    -webkit-transform: translateX(0);
+    -moz-transform: translateX(0);
+    -ms-transform: translateX(0);
+    -o-transform: translateX(0);
+    transform: translateX(0);
+  }
+}
+ 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\node_modules\tailwindcss\index.css 
+============================== 
+@layer theme, base, components, utilities;
+
+@layer theme {
+  @theme default {
+    --font-sans:
+      ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+      "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+    --font-mono:
+      ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+      "Courier New", monospace;
+
+    --color-red-50: oklch(97.1% 0.013 17.38);
+    --color-red-100: oklch(93.6% 0.032 17.717);
+    --color-red-200: oklch(88.5% 0.062 18.334);
+    --color-red-300: oklch(80.8% 0.114 19.571);
+    --color-red-400: oklch(70.4% 0.191 22.216);
+    --color-red-500: oklch(63.7% 0.237 25.331);
+    --color-red-600: oklch(57.7% 0.245 27.325);
+    --color-red-700: oklch(50.5% 0.213 27.518);
+    --color-red-800: oklch(44.4% 0.177 26.899);
+    --color-red-900: oklch(39.6% 0.141 25.723);
+    --color-red-950: oklch(25.8% 0.092 26.042);
+
+    --color-orange-50: oklch(98% 0.016 73.684);
+    --color-orange-100: oklch(95.4% 0.038 75.164);
+    --color-orange-200: oklch(90.1% 0.076 70.697);
+    --color-orange-300: oklch(83.7% 0.128 66.29);
+    --color-orange-400: oklch(75% 0.183 55.934);
+    --color-orange-500: oklch(70.5% 0.213 47.604);
+    --color-orange-600: oklch(64.6% 0.222 41.116);
+    --color-orange-700: oklch(55.3% 0.195 38.402);
+    --color-orange-800: oklch(47% 0.157 37.304);
+    --color-orange-900: oklch(40.8% 0.123 38.172);
+    --color-orange-950: oklch(26.6% 0.079 36.259);
+
+    --color-amber-50: oklch(98.7% 0.022 95.277);
+    --color-amber-100: oklch(96.2% 0.059 95.617);
+    --color-amber-200: oklch(92.4% 0.12 95.746);
+    --color-amber-300: oklch(87.9% 0.169 91.605);
+    --color-amber-400: oklch(82.8% 0.189 84.429);
+    --color-amber-500: oklch(76.9% 0.188 70.08);
+    --color-amber-600: oklch(66.6% 0.179 58.318);
+    --color-amber-700: oklch(55.5% 0.163 48.998);
+    --color-amber-800: oklch(47.3% 0.137 46.201);
+    --color-amber-900: oklch(41.4% 0.112 45.904);
+    --color-amber-950: oklch(27.9% 0.077 45.635);
+
+    --color-yellow-50: oklch(98.7% 0.026 102.212);
+    --color-yellow-100: oklch(97.3% 0.071 103.193);
+    --color-yellow-200: oklch(94.5% 0.129 101.54);
+    --color-yellow-300: oklch(90.5% 0.182 98.111);
+    --color-yellow-400: oklch(85.2% 0.199 91.936);
+    --color-yellow-500: oklch(79.5% 0.184 86.047);
+    --color-yellow-600: oklch(68.1% 0.162 75.834);
+    --color-yellow-700: oklch(55.4% 0.135 66.442);
+    --color-yellow-800: oklch(47.6% 0.114 61.907);
+    --color-yellow-900: oklch(42.1% 0.095 57.708);
+    --color-yellow-950: oklch(28.6% 0.066 53.813);
+
+    --color-lime-50: oklch(98.6% 0.031 120.757);
+    --color-lime-100: oklch(96.7% 0.067 122.328);
+    --color-lime-200: oklch(93.8% 0.127 124.321);
+    --color-lime-300: oklch(89.7% 0.196 126.665);
+    --color-lime-400: oklch(84.1% 0.238 128.85);
+    --color-lime-500: oklch(76.8% 0.233 130.85);
+    --color-lime-600: oklch(64.8% 0.2 131.684);
+    --color-lime-700: oklch(53.2% 0.157 131.589);
+    --color-lime-800: oklch(45.3% 0.124 130.933);
+    --color-lime-900: oklch(40.5% 0.101 131.063);
+    --color-lime-950: oklch(27.4% 0.072 132.109);
+
+    --color-green-50: oklch(98.2% 0.018 155.826);
+    --color-green-100: oklch(96.2% 0.044 156.743);
+    --color-green-200: oklch(92.5% 0.084 155.995);
+    --color-green-300: oklch(87.1% 0.15 154.449);
+    --color-green-400: oklch(79.2% 0.209 151.711);
+    --color-green-500: oklch(72.3% 0.219 149.579);
+    --color-green-600: oklch(62.7% 0.194 149.214);
+    --color-green-700: oklch(52.7% 0.154 150.069);
+    --color-green-800: oklch(44.8% 0.119 151.328);
+    --color-green-900: oklch(39.3% 0.095 152.535);
+    --color-green-950: oklch(26.6% 0.065 152.934);
+
+    --color-emerald-50: oklch(97.9% 0.021 166.113);
+    --color-emerald-100: oklch(95% 0.052 163.051);
+    --color-emerald-200: oklch(90.5% 0.093 164.15);
+    --color-emerald-300: oklch(84.5% 0.143 164.978);
+    --color-emerald-400: oklch(76.5% 0.177 163.223);
+    --color-emerald-500: oklch(69.6% 0.17 162.48);
+    --color-emerald-600: oklch(59.6% 0.145 163.225);
+    --color-emerald-700: oklch(50.8% 0.118 165.612);
+    --color-emerald-800: oklch(43.2% 0.095 166.913);
+    --color-emerald-900: oklch(37.8% 0.077 168.94);
+    --color-emerald-950: oklch(26.2% 0.051 172.552);
+
+    --color-teal-50: oklch(98.4% 0.014 180.72);
+    --color-teal-100: oklch(95.3% 0.051 180.801);
+    --color-teal-200: oklch(91% 0.096 180.426);
+    --color-teal-300: oklch(85.5% 0.138 181.071);
+    --color-teal-400: oklch(77.7% 0.152 181.912);
+    --color-teal-500: oklch(70.4% 0.14 182.503);
+    --color-teal-600: oklch(60% 0.118 184.704);
+    --color-teal-700: oklch(51.1% 0.096 186.391);
+    --color-teal-800: oklch(43.7% 0.078 188.216);
+    --color-teal-900: oklch(38.6% 0.063 188.416);
+    --color-teal-950: oklch(27.7% 0.046 192.524);
+
+    --color-cyan-50: oklch(98.4% 0.019 200.873);
+    --color-cyan-100: oklch(95.6% 0.045 203.388);
+    --color-cyan-200: oklch(91.7% 0.08 205.041);
+    --color-cyan-300: oklch(86.5% 0.127 207.078);
+    --color-cyan-400: oklch(78.9% 0.154 211.53);
+    --color-cyan-500: oklch(71.5% 0.143 215.221);
+    --color-cyan-600: oklch(60.9% 0.126 221.723);
+    --color-cyan-700: oklch(52% 0.105 223.128);
+    --color-cyan-800: oklch(45% 0.085 224.283);
+    --color-cyan-900: oklch(39.8% 0.07 227.392);
+    --color-cyan-950: oklch(30.2% 0.056 229.695);
+
+    --color-sky-50: oklch(97.7% 0.013 236.62);
+    --color-sky-100: oklch(95.1% 0.026 236.824);
+    --color-sky-200: oklch(90.1% 0.058 230.902);
+    --color-sky-300: oklch(82.8% 0.111 230.318);
+    --color-sky-400: oklch(74.6% 0.16 232.661);
+    --color-sky-500: oklch(68.5% 0.169 237.323);
+    --color-sky-600: oklch(58.8% 0.158 241.966);
+    --color-sky-700: oklch(50% 0.134 242.749);
+    --color-sky-800: oklch(44.3% 0.11 240.79);
+    --color-sky-900: oklch(39.1% 0.09 240.876);
+    --color-sky-950: oklch(29.3% 0.066 243.157);
+
+    --color-blue-50: oklch(97% 0.014 254.604);
+    --color-blue-100: oklch(93.2% 0.032 255.585);
+    --color-blue-200: oklch(88.2% 0.059 254.128);
+    --color-blue-300: oklch(80.9% 0.105 251.813);
+    --color-blue-400: oklch(70.7% 0.165 254.624);
+    --color-blue-500: oklch(62.3% 0.214 259.815);
+    --color-blue-600: oklch(54.6% 0.245 262.881);
+    --color-blue-700: oklch(48.8% 0.243 264.376);
+    --color-blue-800: oklch(42.4% 0.199 265.638);
+    --color-blue-900: oklch(37.9% 0.146 265.522);
+    --color-blue-950: oklch(28.2% 0.091 267.935);
+
+    --color-indigo-50: oklch(96.2% 0.018 272.314);
+    --color-indigo-100: oklch(93% 0.034 272.788);
+    --color-indigo-200: oklch(87% 0.065 274.039);
+    --color-indigo-300: oklch(78.5% 0.115 274.713);
+    --color-indigo-400: oklch(67.3% 0.182 276.935);
+    --color-indigo-500: oklch(58.5% 0.233 277.117);
+    --color-indigo-600: oklch(51.1% 0.262 276.966);
+    --color-indigo-700: oklch(45.7% 0.24 277.023);
+    --color-indigo-800: oklch(39.8% 0.195 277.366);
+    --color-indigo-900: oklch(35.9% 0.144 278.697);
+    --color-indigo-950: oklch(25.7% 0.09 281.288);
+
+    --color-violet-50: oklch(96.9% 0.016 293.756);
+    --color-violet-100: oklch(94.3% 0.029 294.588);
+    --color-violet-200: oklch(89.4% 0.057 293.283);
+    --color-violet-300: oklch(81.1% 0.111 293.571);
+    --color-violet-400: oklch(70.2% 0.183 293.541);
+    --color-violet-500: oklch(60.6% 0.25 292.717);
+    --color-violet-600: oklch(54.1% 0.281 293.009);
+    --color-violet-700: oklch(49.1% 0.27 292.581);
+    --color-violet-800: oklch(43.2% 0.232 292.759);
+    --color-violet-900: oklch(38% 0.189 293.745);
+    --color-violet-950: oklch(28.3% 0.141 291.089);
+
+    --color-purple-50: oklch(97.7% 0.014 308.299);
+    --color-purple-100: oklch(94.6% 0.033 307.174);
+    --color-purple-200: oklch(90.2% 0.063 306.703);
+    --color-purple-300: oklch(82.7% 0.119 306.383);
+    --color-purple-400: oklch(71.4% 0.203 305.504);
+    --color-purple-500: oklch(62.7% 0.265 303.9);
+    --color-purple-600: oklch(55.8% 0.288 302.321);
+    --color-purple-700: oklch(49.6% 0.265 301.924);
+    --color-purple-800: oklch(43.8% 0.218 303.724);
+    --color-purple-900: oklch(38.1% 0.176 304.987);
+    --color-purple-950: oklch(29.1% 0.149 302.717);
+
+    --color-fuchsia-50: oklch(97.7% 0.017 320.058);
+    --color-fuchsia-100: oklch(95.2% 0.037 318.852);
+    --color-fuchsia-200: oklch(90.3% 0.076 319.62);
+    --color-fuchsia-300: oklch(83.3% 0.145 321.434);
+    --color-fuchsia-400: oklch(74% 0.238 322.16);
+    --color-fuchsia-500: oklch(66.7% 0.295 322.15);
+    --color-fuchsia-600: oklch(59.1% 0.293 322.896);
+    --color-fuchsia-700: oklch(51.8% 0.253 323.949);
+    --color-fuchsia-800: oklch(45.2% 0.211 324.591);
+    --color-fuchsia-900: oklch(40.1% 0.17 325.612);
+    --color-fuchsia-950: oklch(29.3% 0.136 325.661);
+
+    --color-pink-50: oklch(97.1% 0.014 343.198);
+    --color-pink-100: oklch(94.8% 0.028 342.258);
+    --color-pink-200: oklch(89.9% 0.061 343.231);
+    --color-pink-300: oklch(82.3% 0.12 346.018);
+    --color-pink-400: oklch(71.8% 0.202 349.761);
+    --color-pink-500: oklch(65.6% 0.241 354.308);
+    --color-pink-600: oklch(59.2% 0.249 0.584);
+    --color-pink-700: oklch(52.5% 0.223 3.958);
+    --color-pink-800: oklch(45.9% 0.187 3.815);
+    --color-pink-900: oklch(40.8% 0.153 2.432);
+    --color-pink-950: oklch(28.4% 0.109 3.907);
+
+    --color-rose-50: oklch(96.9% 0.015 12.422);
+    --color-rose-100: oklch(94.1% 0.03 12.58);
+    --color-rose-200: oklch(89.2% 0.058 10.001);
+    --color-rose-300: oklch(81% 0.117 11.638);
+    --color-rose-400: oklch(71.2% 0.194 13.428);
+    --color-rose-500: oklch(64.5% 0.246 16.439);
+    --color-rose-600: oklch(58.6% 0.253 17.585);
+    --color-rose-700: oklch(51.4% 0.222 16.935);
+    --color-rose-800: oklch(45.5% 0.188 13.697);
+    --color-rose-900: oklch(41% 0.159 10.272);
+    --color-rose-950: oklch(27.1% 0.105 12.094);
+
+    --color-slate-50: oklch(98.4% 0.003 247.858);
+    --color-slate-100: oklch(96.8% 0.007 247.896);
+    --color-slate-200: oklch(92.9% 0.013 255.508);
+    --color-slate-300: oklch(86.9% 0.022 252.894);
+    --color-slate-400: oklch(70.4% 0.04 256.788);
+    --color-slate-500: oklch(55.4% 0.046 257.417);
+    --color-slate-600: oklch(44.6% 0.043 257.281);
+    --color-slate-700: oklch(37.2% 0.044 257.287);
+    --color-slate-800: oklch(27.9% 0.041 260.031);
+    --color-slate-900: oklch(20.8% 0.042 265.755);
+    --color-slate-950: oklch(12.9% 0.042 264.695);
+
+    --color-gray-50: oklch(98.5% 0.002 247.839);
+    --color-gray-100: oklch(96.7% 0.003 264.542);
+    --color-gray-200: oklch(92.8% 0.006 264.531);
+    --color-gray-300: oklch(87.2% 0.01 258.338);
+    --color-gray-400: oklch(70.7% 0.022 261.325);
+    --color-gray-500: oklch(55.1% 0.027 264.364);
+    --color-gray-600: oklch(44.6% 0.03 256.802);
+    --color-gray-700: oklch(37.3% 0.034 259.733);
+    --color-gray-800: oklch(27.8% 0.033 256.848);
+    --color-gray-900: oklch(21% 0.034 264.665);
+    --color-gray-950: oklch(13% 0.028 261.692);
+
+    --color-zinc-50: oklch(98.5% 0 0);
+    --color-zinc-100: oklch(96.7% 0.001 286.375);
+    --color-zinc-200: oklch(92% 0.004 286.32);
+    --color-zinc-300: oklch(87.1% 0.006 286.286);
+    --color-zinc-400: oklch(70.5% 0.015 286.067);
+    --color-zinc-500: oklch(55.2% 0.016 285.938);
+    --color-zinc-600: oklch(44.2% 0.017 285.786);
+    --color-zinc-700: oklch(37% 0.013 285.805);
+    --color-zinc-800: oklch(27.4% 0.006 286.033);
+    --color-zinc-900: oklch(21% 0.006 285.885);
+    --color-zinc-950: oklch(14.1% 0.005 285.823);
+
+    --color-neutral-50: oklch(98.5% 0 0);
+    --color-neutral-100: oklch(97% 0 0);
+    --color-neutral-200: oklch(92.2% 0 0);
+    --color-neutral-300: oklch(87% 0 0);
+    --color-neutral-400: oklch(70.8% 0 0);
+    --color-neutral-500: oklch(55.6% 0 0);
+    --color-neutral-600: oklch(43.9% 0 0);
+    --color-neutral-700: oklch(37.1% 0 0);
+    --color-neutral-800: oklch(26.9% 0 0);
+    --color-neutral-900: oklch(20.5% 0 0);
+    --color-neutral-950: oklch(14.5% 0 0);
+
+    --color-stone-50: oklch(98.5% 0.001 106.423);
+    --color-stone-100: oklch(97% 0.001 106.424);
+    --color-stone-200: oklch(92.3% 0.003 48.717);
+    --color-stone-300: oklch(86.9% 0.005 56.366);
+    --color-stone-400: oklch(70.9% 0.01 56.259);
+    --color-stone-500: oklch(55.3% 0.013 58.071);
+    --color-stone-600: oklch(44.4% 0.011 73.639);
+    --color-stone-700: oklch(37.4% 0.01 67.558);
+    --color-stone-800: oklch(26.8% 0.007 34.298);
+    --color-stone-900: oklch(21.6% 0.006 56.043);
+    --color-stone-950: oklch(14.7% 0.004 49.25);
+
+    --color-mauve-50: oklch(98.5% 0 0);
+    --color-mauve-100: oklch(96% 0.003 325.6);
+    --color-mauve-200: oklch(92.2% 0.005 325.62);
+    --color-mauve-300: oklch(86.5% 0.012 325.68);
+    --color-mauve-400: oklch(71.1% 0.019 323.02);
+    --color-mauve-500: oklch(54.2% 0.034 322.5);
+    --color-mauve-600: oklch(43.5% 0.029 321.78);
+    --color-mauve-700: oklch(36.4% 0.029 323.89);
+    --color-mauve-800: oklch(26.3% 0.024 320.12);
+    --color-mauve-900: oklch(21.2% 0.019 322.12);
+    --color-mauve-950: oklch(14.5% 0.008 326);
+
+    --color-olive-50: oklch(98.8% 0.003 106.5);
+    --color-olive-100: oklch(96.6% 0.005 106.5);
+    --color-olive-200: oklch(93% 0.007 106.5);
+    --color-olive-300: oklch(88% 0.011 106.6);
+    --color-olive-400: oklch(73.7% 0.021 106.9);
+    --color-olive-500: oklch(58% 0.031 107.3);
+    --color-olive-600: oklch(46.6% 0.025 107.3);
+    --color-olive-700: oklch(39.4% 0.023 107.4);
+    --color-olive-800: oklch(28.6% 0.016 107.4);
+    --color-olive-900: oklch(22.8% 0.013 107.4);
+    --color-olive-950: oklch(15.3% 0.006 107.1);
+
+    --color-mist-50: oklch(98.7% 0.002 197.1);
+    --color-mist-100: oklch(96.3% 0.002 197.1);
+    --color-mist-200: oklch(92.5% 0.005 214.3);
+    --color-mist-300: oklch(87.2% 0.007 219.6);
+    --color-mist-400: oklch(72.3% 0.014 214.4);
+    --color-mist-500: oklch(56% 0.021 213.5);
+    --color-mist-600: oklch(45% 0.017 213.2);
+    --color-mist-700: oklch(37.8% 0.015 216);
+    --color-mist-800: oklch(27.5% 0.011 216.9);
+    --color-mist-900: oklch(21.8% 0.008 223.9);
+    --color-mist-950: oklch(14.8% 0.004 228.8);
+
+    --color-taupe-50: oklch(98.6% 0.002 67.8);
+    --color-taupe-100: oklch(96% 0.002 17.2);
+    --color-taupe-200: oklch(92.2% 0.005 34.3);
+    --color-taupe-300: oklch(86.8% 0.007 39.5);
+    --color-taupe-400: oklch(71.4% 0.014 41.2);
+    --color-taupe-500: oklch(54.7% 0.021 43.1);
+    --color-taupe-600: oklch(43.8% 0.017 39.3);
+    --color-taupe-700: oklch(36.7% 0.016 35.7);
+    --color-taupe-800: oklch(26.8% 0.011 36.5);
+    --color-taupe-900: oklch(21.4% 0.009 43.1);
+    --color-taupe-950: oklch(14.7% 0.004 49.3);
+
+    --color-black: #000;
+    --color-white: #fff;
+
+    --spacing: 0.25rem;
+
+    --breakpoint-sm: 40rem;
+    --breakpoint-md: 48rem;
+    --breakpoint-lg: 64rem;
+    --breakpoint-xl: 80rem;
+    --breakpoint-2xl: 96rem;
+
+    --container-3xs: 16rem;
+    --container-2xs: 18rem;
+    --container-xs: 20rem;
+    --container-sm: 24rem;
+    --container-md: 28rem;
+    --container-lg: 32rem;
+    --container-xl: 36rem;
+    --container-2xl: 42rem;
+    --container-3xl: 48rem;
+    --container-4xl: 56rem;
+    --container-5xl: 64rem;
+    --container-6xl: 72rem;
+    --container-7xl: 80rem;
+
+    --text-xs: 0.75rem;
+    --text-xs--line-height: calc(1 / 0.75);
+    --text-sm: 0.875rem;
+    --text-sm--line-height: calc(1.25 / 0.875);
+    --text-base: 1rem;
+    --text-base--line-height: calc(1.5 / 1);
+    --text-lg: 1.125rem;
+    --text-lg--line-height: calc(1.75 / 1.125);
+    --text-xl: 1.25rem;
+    --text-xl--line-height: calc(1.75 / 1.25);
+    --text-2xl: 1.5rem;
+    --text-2xl--line-height: calc(2 / 1.5);
+    --text-3xl: 1.875rem;
+    --text-3xl--line-height: calc(2.25 / 1.875);
+    --text-4xl: 2.25rem;
+    --text-4xl--line-height: calc(2.5 / 2.25);
+    --text-5xl: 3rem;
+    --text-5xl--line-height: 1;
+    --text-6xl: 3.75rem;
+    --text-6xl--line-height: 1;
+    --text-7xl: 4.5rem;
+    --text-7xl--line-height: 1;
+    --text-8xl: 6rem;
+    --text-8xl--line-height: 1;
+    --text-9xl: 8rem;
+    --text-9xl--line-height: 1;
+
+    --font-weight-thin: 100;
+    --font-weight-extralight: 200;
+    --font-weight-light: 300;
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --font-weight-extrabold: 800;
+    --font-weight-black: 900;
+
+    --tracking-tighter: -0.05em;
+    --tracking-tight: -0.025em;
+    --tracking-normal: 0em;
+    --tracking-wide: 0.025em;
+    --tracking-wider: 0.05em;
+    --tracking-widest: 0.1em;
+
+    --leading-tight: 1.25;
+    --leading-snug: 1.375;
+    --leading-normal: 1.5;
+    --leading-relaxed: 1.625;
+    --leading-loose: 2;
+
+    --radius-xs: 0.125rem;
+    --radius-sm: 0.25rem;
+    --radius-md: 0.375rem;
+    --radius-lg: 0.5rem;
+    --radius-xl: 0.75rem;
+    --radius-2xl: 1rem;
+    --radius-3xl: 1.5rem;
+    --radius-4xl: 2rem;
+
+    --shadow-2xs: 0 1px rgb(0 0 0 / 0.05);
+    --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+    --shadow-md:
+      0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    --shadow-lg:
+      0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    --shadow-xl:
+      0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+    --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+
+    --inset-shadow-2xs: inset 0 1px rgb(0 0 0 / 0.05);
+    --inset-shadow-xs: inset 0 1px 1px rgb(0 0 0 / 0.05);
+    --inset-shadow-sm: inset 0 2px 4px rgb(0 0 0 / 0.05);
+
+    --drop-shadow-xs: 0 1px 1px rgb(0 0 0 / 0.05);
+    --drop-shadow-sm: 0 1px 2px rgb(0 0 0 / 0.15);
+    --drop-shadow-md: 0 3px 3px rgb(0 0 0 / 0.12);
+    --drop-shadow-lg: 0 4px 4px rgb(0 0 0 / 0.15);
+    --drop-shadow-xl: 0 9px 7px rgb(0 0 0 / 0.1);
+    --drop-shadow-2xl: 0 25px 25px rgb(0 0 0 / 0.15);
+
+    --text-shadow-2xs: 0px 1px 0px rgb(0 0 0 / 0.15);
+    --text-shadow-xs: 0px 1px 1px rgb(0 0 0 / 0.2);
+    --text-shadow-sm:
+      0px 1px 0px rgb(0 0 0 / 0.075), 0px 1px 1px rgb(0 0 0 / 0.075),
+      0px 2px 2px rgb(0 0 0 / 0.075);
+    --text-shadow-md:
+      0px 1px 1px rgb(0 0 0 / 0.1), 0px 1px 2px rgb(0 0 0 / 0.1),
+      0px 2px 4px rgb(0 0 0 / 0.1);
+    --text-shadow-lg:
+      0px 1px 2px rgb(0 0 0 / 0.1), 0px 3px 2px rgb(0 0 0 / 0.1),
+      0px 4px 8px rgb(0 0 0 / 0.1);
+
+    --ease-in: cubic-bezier(0.4, 0, 1, 1);
+    --ease-out: cubic-bezier(0, 0, 0.2, 1);
+    --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+
+    --animate-spin: spin 1s linear infinite;
+    --animate-ping: ping 1s cubic-bezier(0, 0, 0.2, 1) infinite;
+    --animate-pulse: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    --animate-bounce: bounce 1s infinite;
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes ping {
+      75%,
+      100% {
+        transform: scale(2);
+        opacity: 0;
+      }
+    }
+
+    @keyframes pulse {
+      50% {
+        opacity: 0.5;
+      }
+    }
+
+    @keyframes bounce {
+      0%,
+      100% {
+        transform: translateY(-25%);
+        animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+      }
+
+      50% {
+        transform: none;
+        animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+      }
+    }
+
+    --blur-xs: 4px;
+    --blur-sm: 8px;
+    --blur-md: 12px;
+    --blur-lg: 16px;
+    --blur-xl: 24px;
+    --blur-2xl: 40px;
+    --blur-3xl: 64px;
+
+    --perspective-dramatic: 100px;
+    --perspective-near: 300px;
+    --perspective-normal: 500px;
+    --perspective-midrange: 800px;
+    --perspective-distant: 1200px;
+
+    --aspect-video: 16 / 9;
+
+    --default-transition-duration: 150ms;
+    --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    --default-font-family: --theme(--font-sans, initial);
+    --default-font-feature-settings: --theme(
+      --font-sans--font-feature-settings,
+      initial
+    );
+    --default-font-variation-settings: --theme(
+      --font-sans--font-variation-settings,
+      initial
+    );
+    --default-mono-font-family: --theme(--font-mono, initial);
+    --default-mono-font-feature-settings: --theme(
+      --font-mono--font-feature-settings,
+      initial
+    );
+    --default-mono-font-variation-settings: --theme(
+      --font-mono--font-variation-settings,
+      initial
+    );
+  }
+
+  /* Deprecated */
+  @theme default inline reference {
+    --blur: 8px;
+    --shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+    --shadow-inner: inset 0 2px 4px 0 rgb(0 0 0 / 0.05);
+    --drop-shadow: 0 1px 2px rgb(0 0 0 / 0.1), 0 1px 1px rgb(0 0 0 / 0.06);
+    --radius: 0.25rem;
+    --max-width-prose: 65ch;
+  }
+}
+
+@layer base {
+  /*
+  1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+  2. Remove default margins and padding
+  3. Reset all borders.
+*/
+
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    box-sizing: border-box; /* 1 */
+    margin: 0; /* 2 */
+    padding: 0; /* 2 */
+    border: 0 solid; /* 3 */
+  }
+
+  /*
+  1. Use a consistent sensible line-height in all browsers.
+  2. Prevent adjustments of font size after orientation changes in iOS.
+  3. Use a more readable tab size.
+  4. Use the user's configured `sans` font-family by default.
+  5. Use the user's configured `sans` font-feature-settings by default.
+  6. Use the user's configured `sans` font-variation-settings by default.
+  7. Disable tap highlights on iOS.
+*/
+
+  html,
+  :host {
+    line-height: 1.5; /* 1 */
+    -webkit-text-size-adjust: 100%; /* 2 */
+    tab-size: 4; /* 3 */
+    font-family: --theme(
+      --default-font-family,
+      ui-sans-serif,
+      system-ui,
+      sans-serif,
+      "Apple Color Emoji",
+      "Segoe UI Emoji",
+      "Segoe UI Symbol",
+      "Noto Color Emoji"
+    ); /* 4 */
+    font-feature-settings: --theme(
+      --default-font-feature-settings,
+      normal
+    ); /* 5 */
+    font-variation-settings: --theme(
+      --default-font-variation-settings,
+      normal
+    ); /* 6 */
+    -webkit-tap-highlight-color: transparent; /* 7 */
+  }
+
+  /*
+  1. Add the correct height in Firefox.
+  2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)
+  3. Reset the default border style to a 1px solid border.
+*/
+
+  hr {
+    height: 0; /* 1 */
+    color: inherit; /* 2 */
+    border-top-width: 1px; /* 3 */
+  }
+
+  /*
+  Add the correct text decoration in Chrome, Edge, and Safari.
+*/
+
+  abbr:where([title]) {
+    -webkit-text-decoration: underline dotted;
+    text-decoration: underline dotted;
+  }
+
+  /*
+  Remove the default font size and weight for headings.
+*/
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-size: inherit;
+    font-weight: inherit;
+  }
+
+  /*
+  Reset links to optimize for opt-in styling instead of opt-out.
+*/
+
+  a {
+    color: inherit;
+    -webkit-text-decoration: inherit;
+    text-decoration: inherit;
+  }
+
+  /*
+  Add the correct font weight in Edge and Safari.
+*/
+
+  b,
+  strong {
+    font-weight: bolder;
+  }
+
+  /*
+  1. Use the user's configured `mono` font-family by default.
+  2. Use the user's configured `mono` font-feature-settings by default.
+  3. Use the user's configured `mono` font-variation-settings by default.
+  4. Correct the odd `em` font sizing in all browsers.
+*/
+
+  code,
+  kbd,
+  samp,
+  pre {
+    font-family: --theme(
+      --default-mono-font-family,
+      ui-monospace,
+      SFMono-Regular,
+      Menlo,
+      Monaco,
+      Consolas,
+      "Liberation Mono",
+      "Courier New",
+      monospace
+    ); /* 1 */
+    font-feature-settings: --theme(
+      --default-mono-font-feature-settings,
+      normal
+    ); /* 2 */
+    font-variation-settings: --theme(
+      --default-mono-font-variation-settings,
+      normal
+    ); /* 3 */
+    font-size: 1em; /* 4 */
+  }
+
+  /*
+  Add the correct font size in all browsers.
+*/
+
+  small {
+    font-size: 80%;
+  }
+
+  /*
+  Prevent `sub` and `sup` elements from affecting the line height in all browsers.
+*/
+
+  sub,
+  sup {
+    font-size: 75%;
+    line-height: 0;
+    position: relative;
+    vertical-align: baseline;
+  }
+
+  sub {
+    bottom: -0.25em;
+  }
+
+  sup {
+    top: -0.5em;
+  }
+
+  /*
+  1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)
+  2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)
+  3. Remove gaps between table borders by default.
+*/
+
+  table {
+    text-indent: 0; /* 1 */
+    border-color: inherit; /* 2 */
+    border-collapse: collapse; /* 3 */
+  }
+
+  /*
+  Use the modern Firefox focus style for all focusable elements.
+*/
+
+  :-moz-focusring {
+    outline: auto;
+  }
+
+  /*
+  Add the correct vertical alignment in Chrome and Firefox.
+*/
+
+  progress {
+    vertical-align: baseline;
+  }
+
+  /*
+  Add the correct display in Chrome and Safari.
+*/
+
+  summary {
+    display: list-item;
+  }
+
+  /*
+  Make lists unstyled by default.
+*/
+
+  ol,
+  ul,
+  menu {
+    list-style: none;
+  }
+
+  /*
+  1. Make replaced elements `display: block` by default. (https://github.com/mozdevs/cssremedy/issues/14)
+  2. Add `vertical-align: middle` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)
+      This can trigger a poorly considered lint error in some tools but is included by design.
+*/
+
+  img,
+  svg,
+  video,
+  canvas,
+  audio,
+  iframe,
+  embed,
+  object {
+    display: block; /* 1 */
+    vertical-align: middle; /* 2 */
+  }
+
+  /*
+  Constrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)
+*/
+
+  img,
+  video {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /*
+  1. Inherit font styles in all browsers.
+  2. Remove border radius in all browsers.
+  3. Remove background color in all browsers.
+  4. Ensure consistent opacity for disabled states in all browsers.
+*/
+
+  button,
+  input,
+  select,
+  optgroup,
+  textarea,
+  ::file-selector-button {
+    font: inherit; /* 1 */
+    font-feature-settings: inherit; /* 1 */
+    font-variation-settings: inherit; /* 1 */
+    letter-spacing: inherit; /* 1 */
+    color: inherit; /* 1 */
+    border-radius: 0; /* 2 */
+    background-color: transparent; /* 3 */
+    opacity: 1; /* 4 */
+  }
+
+  /*
+  Restore default font weight.
+*/
+
+  :where(select:is([multiple], [size])) optgroup {
+    font-weight: bolder;
+  }
+
+  /*
+  Restore indentation.
+*/
+
+  :where(select:is([multiple], [size])) optgroup option {
+    padding-inline-start: 20px;
+  }
+
+  /*
+  Restore space after button.
+*/
+
+  ::file-selector-button {
+    margin-inline-end: 4px;
+  }
+
+  /*
+  Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
+*/
+
+  ::placeholder {
+    opacity: 1;
+  }
+
+  /*
+  Set the default placeholder color to a semi-transparent version of the current text color in browsers that do not
+  crash when using `color-mix(…)` with `currentcolor`. (https://github.com/tailwindlabs/tailwindcss/issues/17194)
+*/
+
+  @supports (not (-webkit-appearance: -apple-pay-button)) /* Not Safari */ or
+    (contain-intrinsic-size: 1px) /* Safari 17+ */ {
+    ::placeholder {
+      color: color-mix(in oklab, currentcolor 50%, transparent);
+    }
+  }
+
+  /*
+  Prevent resizing textareas horizontally by default.
+*/
+
+  textarea {
+    resize: vertical;
+  }
+
+  /*
+  Remove the inner padding in Chrome and Safari on macOS.
+*/
+
+  ::-webkit-search-decoration {
+    -webkit-appearance: none;
+  }
+
+  /*
+  1. Ensure date/time inputs have the same height when empty in iOS Safari.
+  2. Ensure text alignment can be changed on date/time inputs in iOS Safari.
+*/
+
+  ::-webkit-date-and-time-value {
+    min-height: 1lh; /* 1 */
+    text-align: inherit; /* 2 */
+  }
+
+  /*
+  Prevent height from changing on date/time inputs in macOS Safari when the input is set to `display: block`.
+*/
+
+  ::-webkit-datetime-edit {
+    display: inline-flex;
+  }
+
+  /*
+  Remove excess padding from pseudo-elements in date/time inputs to ensure consistent height across browsers.
+*/
+
+  ::-webkit-datetime-edit-fields-wrapper {
+    padding: 0;
+  }
+
+  ::-webkit-datetime-edit,
+  ::-webkit-datetime-edit-year-field,
+  ::-webkit-datetime-edit-month-field,
+  ::-webkit-datetime-edit-day-field,
+  ::-webkit-datetime-edit-hour-field,
+  ::-webkit-datetime-edit-minute-field,
+  ::-webkit-datetime-edit-second-field,
+  ::-webkit-datetime-edit-millisecond-field,
+  ::-webkit-datetime-edit-meridiem-field {
+    padding-block: 0;
+  }
+
+  /*
+  Center dropdown marker shown on inputs with paired `<datalist>`s in Chrome. (https://github.com/tailwindlabs/tailwindcss/issues/18499)
+*/
+
+  ::-webkit-calendar-picker-indicator {
+    line-height: 1;
+  }
+
+  /*
+  Remove the additional `:invalid` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)
+*/
+
+  :-moz-ui-invalid {
+    box-shadow: none;
+  }
+
+  /*
+  Correct the inability to style the border radius in iOS Safari.
+*/
+
+  button,
+  input:where([type="button"], [type="reset"], [type="submit"]),
+  ::file-selector-button {
+    appearance: button;
+  }
+
+  /*
+  Correct the cursor style of increment and decrement buttons in Safari.
+*/
+
+  ::-webkit-inner-spin-button,
+  ::-webkit-outer-spin-button {
+    height: auto;
+  }
+
+  /*
+  Make elements with the HTML hidden attribute stay hidden by default.
+*/
+
+  [hidden]:where(:not([hidden="until-found"])) {
+    display: none !important;
+  }
+}
+
+@layer utilities {
+  @tailwind utilities;
+}
+ 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\node_modules\tailwindcss\preflight.css 
+============================== 
+/*
+  1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+  2. Remove default margins and padding
+  3. Reset all borders.
+*/
+
+*,
+::after,
+::before,
+::backdrop,
+::file-selector-button {
+  box-sizing: border-box; /* 1 */
+  margin: 0; /* 2 */
+  padding: 0; /* 2 */
+  border: 0 solid; /* 3 */
+}
+
+/*
+  1. Use a consistent sensible line-height in all browsers.
+  2. Prevent adjustments of font size after orientation changes in iOS.
+  3. Use a more readable tab size.
+  4. Use the user's configured `sans` font-family by default.
+  5. Use the user's configured `sans` font-feature-settings by default.
+  6. Use the user's configured `sans` font-variation-settings by default.
+  7. Disable tap highlights on iOS.
+*/
+
+html,
+:host {
+  line-height: 1.5; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+  tab-size: 4; /* 3 */
+  font-family: --theme(
+    --default-font-family,
+    ui-sans-serif,
+    system-ui,
+    sans-serif,
+    'Apple Color Emoji',
+    'Segoe UI Emoji',
+    'Segoe UI Symbol',
+    'Noto Color Emoji'
+  ); /* 4 */
+  font-feature-settings: --theme(--default-font-feature-settings, normal); /* 5 */
+  font-variation-settings: --theme(--default-font-variation-settings, normal); /* 6 */
+  -webkit-tap-highlight-color: transparent; /* 7 */
+}
+
+/*
+  1. Add the correct height in Firefox.
+  2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)
+  3. Reset the default border style to a 1px solid border.
+*/
+
+hr {
+  height: 0; /* 1 */
+  color: inherit; /* 2 */
+  border-top-width: 1px; /* 3 */
+}
+
+/*
+  Add the correct text decoration in Chrome, Edge, and Safari.
+*/
+
+abbr:where([title]) {
+  -webkit-text-decoration: underline dotted;
+  text-decoration: underline dotted;
+}
+
+/*
+  Remove the default font size and weight for headings.
+*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/*
+  Reset links to optimize for opt-in styling instead of opt-out.
+*/
+
+a {
+  color: inherit;
+  -webkit-text-decoration: inherit;
+  text-decoration: inherit;
+}
+
+/*
+  Add the correct font weight in Edge and Safari.
+*/
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+/*
+  1. Use the user's configured `mono` font-family by default.
+  2. Use the user's configured `mono` font-feature-settings by default.
+  3. Use the user's configured `mono` font-variation-settings by default.
+  4. Correct the odd `em` font sizing in all browsers.
+*/
+
+code,
+kbd,
+samp,
+pre {
+  font-family: --theme(
+    --default-mono-font-family,
+    ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Monaco,
+    Consolas,
+    'Liberation Mono',
+    'Courier New',
+    monospace
+  ); /* 1 */
+  font-feature-settings: --theme(--default-mono-font-feature-settings, normal); /* 2 */
+  font-variation-settings: --theme(--default-mono-font-variation-settings, normal); /* 3 */
+  font-size: 1em; /* 4 */
+}
+
+/*
+  Add the correct font size in all browsers.
+*/
+
+small {
+  font-size: 80%;
+}
+
+/*
+  Prevent `sub` and `sup` elements from affecting the line height in all browsers.
+*/
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/*
+  1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)
+  2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)
+  3. Remove gaps between table borders by default.
+*/
+
+table {
+  text-indent: 0; /* 1 */
+  border-color: inherit; /* 2 */
+  border-collapse: collapse; /* 3 */
+}
+
+/*
+  Use the modern Firefox focus style for all focusable elements.
+*/
+
+:-moz-focusring {
+  outline: auto;
+}
+
+/*
+  Add the correct vertical alignment in Chrome and Firefox.
+*/
+
+progress {
+  vertical-align: baseline;
+}
+
+/*
+  Add the correct display in Chrome and Safari.
+*/
+
+summary {
+  display: list-item;
+}
+
+/*
+  Make lists unstyled by default.
+*/
+
+ol,
+ul,
+menu {
+  list-style: none;
+}
+
+/*
+  1. Make replaced elements `display: block` by default. (https://github.com/mozdevs/cssremedy/issues/14)
+  2. Add `vertical-align: middle` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)
+      This can trigger a poorly considered lint error in some tools but is included by design.
+*/
+
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+  display: block; /* 1 */
+  vertical-align: middle; /* 2 */
+}
+
+/*
+  Constrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)
+*/
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/*
+  1. Inherit font styles in all browsers.
+  2. Remove border radius in all browsers.
+  3. Remove background color in all browsers.
+  4. Ensure consistent opacity for disabled states in all browsers.
+*/
+
+button,
+input,
+select,
+optgroup,
+textarea,
+::file-selector-button {
+  font: inherit; /* 1 */
+  font-feature-settings: inherit; /* 1 */
+  font-variation-settings: inherit; /* 1 */
+  letter-spacing: inherit; /* 1 */
+  color: inherit; /* 1 */
+  border-radius: 0; /* 2 */
+  background-color: transparent; /* 3 */
+  opacity: 1; /* 4 */
+}
+
+/*
+  Restore default font weight.
+*/
+
+:where(select:is([multiple], [size])) optgroup {
+  font-weight: bolder;
+}
+
+/*
+  Restore indentation.
+*/
+
+:where(select:is([multiple], [size])) optgroup option {
+  padding-inline-start: 20px;
+}
+
+/*
+  Restore space after button.
+*/
+
+::file-selector-button {
+  margin-inline-end: 4px;
+}
+
+/*
+  Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
+*/
+
+::placeholder {
+  opacity: 1;
+}
+
+/*
+  Set the default placeholder color to a semi-transparent version of the current text color in browsers that do not
+  crash when using `color-mix(…)` with `currentcolor`. (https://github.com/tailwindlabs/tailwindcss/issues/17194)
+*/
+
+@supports (not (-webkit-appearance: -apple-pay-button)) /* Not Safari */ or
+  (contain-intrinsic-size: 1px) /* Safari 17+ */ {
+  ::placeholder {
+    color: color-mix(in oklab, currentcolor 50%, transparent);
+  }
+}
+
+/*
+  Prevent resizing textareas horizontally by default.
+*/
+
+textarea {
+  resize: vertical;
+}
+
+/*
+  Remove the inner padding in Chrome and Safari on macOS.
+*/
+
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/*
+  1. Ensure date/time inputs have the same height when empty in iOS Safari.
+  2. Ensure text alignment can be changed on date/time inputs in iOS Safari.
+*/
+
+::-webkit-date-and-time-value {
+  min-height: 1lh; /* 1 */
+  text-align: inherit; /* 2 */
+}
+
+/*
+  Prevent height from changing on date/time inputs in macOS Safari when the input is set to `display: block`.
+*/
+
+::-webkit-datetime-edit {
+  display: inline-flex;
+}
+
+/*
+  Remove excess padding from pseudo-elements in date/time inputs to ensure consistent height across browsers.
+*/
+
+::-webkit-datetime-edit-fields-wrapper {
+  padding: 0;
+}
+
+::-webkit-datetime-edit,
+::-webkit-datetime-edit-year-field,
+::-webkit-datetime-edit-month-field,
+::-webkit-datetime-edit-day-field,
+::-webkit-datetime-edit-hour-field,
+::-webkit-datetime-edit-minute-field,
+::-webkit-datetime-edit-second-field,
+::-webkit-datetime-edit-millisecond-field,
+::-webkit-datetime-edit-meridiem-field {
+  padding-block: 0;
+}
+
+/*
+  Center dropdown marker shown on inputs with paired `<datalist>`s in Chrome. (https://github.com/tailwindlabs/tailwindcss/issues/18499)
+*/
+
+::-webkit-calendar-picker-indicator {
+  line-height: 1;
+}
+
+/*
+  Remove the additional `:invalid` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)
+*/
+
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+
+/*
+  Correct the inability to style the border radius in iOS Safari.
+*/
+
+button,
+input:where([type='button'], [type='reset'], [type='submit']),
+::file-selector-button {
+  appearance: button;
+}
+
+/*
+  Correct the cursor style of increment and decrement buttons in Safari.
+*/
+
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/*
+  Make elements with the HTML hidden attribute stay hidden by default.
+*/
+
+[hidden]:where(:not([hidden='until-found'])) {
+  display: none !important;
+}
+ 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\node_modules\tailwindcss\theme.css 
+============================== 
+@theme default {
+  --font-sans:
+    ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+    'Noto Color Emoji';
+  --font-serif: ui-serif, Georgia, Cambria, 'Times New Roman', Times, serif;
+  --font-mono:
+    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New',
+    monospace;
+
+  --color-red-50: oklch(97.1% 0.013 17.38);
+  --color-red-100: oklch(93.6% 0.032 17.717);
+  --color-red-200: oklch(88.5% 0.062 18.334);
+  --color-red-300: oklch(80.8% 0.114 19.571);
+  --color-red-400: oklch(70.4% 0.191 22.216);
+  --color-red-500: oklch(63.7% 0.237 25.331);
+  --color-red-600: oklch(57.7% 0.245 27.325);
+  --color-red-700: oklch(50.5% 0.213 27.518);
+  --color-red-800: oklch(44.4% 0.177 26.899);
+  --color-red-900: oklch(39.6% 0.141 25.723);
+  --color-red-950: oklch(25.8% 0.092 26.042);
+
+  --color-orange-50: oklch(98% 0.016 73.684);
+  --color-orange-100: oklch(95.4% 0.038 75.164);
+  --color-orange-200: oklch(90.1% 0.076 70.697);
+  --color-orange-300: oklch(83.7% 0.128 66.29);
+  --color-orange-400: oklch(75% 0.183 55.934);
+  --color-orange-500: oklch(70.5% 0.213 47.604);
+  --color-orange-600: oklch(64.6% 0.222 41.116);
+  --color-orange-700: oklch(55.3% 0.195 38.402);
+  --color-orange-800: oklch(47% 0.157 37.304);
+  --color-orange-900: oklch(40.8% 0.123 38.172);
+  --color-orange-950: oklch(26.6% 0.079 36.259);
+
+  --color-amber-50: oklch(98.7% 0.022 95.277);
+  --color-amber-100: oklch(96.2% 0.059 95.617);
+  --color-amber-200: oklch(92.4% 0.12 95.746);
+  --color-amber-300: oklch(87.9% 0.169 91.605);
+  --color-amber-400: oklch(82.8% 0.189 84.429);
+  --color-amber-500: oklch(76.9% 0.188 70.08);
+  --color-amber-600: oklch(66.6% 0.179 58.318);
+  --color-amber-700: oklch(55.5% 0.163 48.998);
+  --color-amber-800: oklch(47.3% 0.137 46.201);
+  --color-amber-900: oklch(41.4% 0.112 45.904);
+  --color-amber-950: oklch(27.9% 0.077 45.635);
+
+  --color-yellow-50: oklch(98.7% 0.026 102.212);
+  --color-yellow-100: oklch(97.3% 0.071 103.193);
+  --color-yellow-200: oklch(94.5% 0.129 101.54);
+  --color-yellow-300: oklch(90.5% 0.182 98.111);
+  --color-yellow-400: oklch(85.2% 0.199 91.936);
+  --color-yellow-500: oklch(79.5% 0.184 86.047);
+  --color-yellow-600: oklch(68.1% 0.162 75.834);
+  --color-yellow-700: oklch(55.4% 0.135 66.442);
+  --color-yellow-800: oklch(47.6% 0.114 61.907);
+  --color-yellow-900: oklch(42.1% 0.095 57.708);
+  --color-yellow-950: oklch(28.6% 0.066 53.813);
+
+  --color-lime-50: oklch(98.6% 0.031 120.757);
+  --color-lime-100: oklch(96.7% 0.067 122.328);
+  --color-lime-200: oklch(93.8% 0.127 124.321);
+  --color-lime-300: oklch(89.7% 0.196 126.665);
+  --color-lime-400: oklch(84.1% 0.238 128.85);
+  --color-lime-500: oklch(76.8% 0.233 130.85);
+  --color-lime-600: oklch(64.8% 0.2 131.684);
+  --color-lime-700: oklch(53.2% 0.157 131.589);
+  --color-lime-800: oklch(45.3% 0.124 130.933);
+  --color-lime-900: oklch(40.5% 0.101 131.063);
+  --color-lime-950: oklch(27.4% 0.072 132.109);
+
+  --color-green-50: oklch(98.2% 0.018 155.826);
+  --color-green-100: oklch(96.2% 0.044 156.743);
+  --color-green-200: oklch(92.5% 0.084 155.995);
+  --color-green-300: oklch(87.1% 0.15 154.449);
+  --color-green-400: oklch(79.2% 0.209 151.711);
+  --color-green-500: oklch(72.3% 0.219 149.579);
+  --color-green-600: oklch(62.7% 0.194 149.214);
+  --color-green-700: oklch(52.7% 0.154 150.069);
+  --color-green-800: oklch(44.8% 0.119 151.328);
+  --color-green-900: oklch(39.3% 0.095 152.535);
+  --color-green-950: oklch(26.6% 0.065 152.934);
+
+  --color-emerald-50: oklch(97.9% 0.021 166.113);
+  --color-emerald-100: oklch(95% 0.052 163.051);
+  --color-emerald-200: oklch(90.5% 0.093 164.15);
+  --color-emerald-300: oklch(84.5% 0.143 164.978);
+  --color-emerald-400: oklch(76.5% 0.177 163.223);
+  --color-emerald-500: oklch(69.6% 0.17 162.48);
+  --color-emerald-600: oklch(59.6% 0.145 163.225);
+  --color-emerald-700: oklch(50.8% 0.118 165.612);
+  --color-emerald-800: oklch(43.2% 0.095 166.913);
+  --color-emerald-900: oklch(37.8% 0.077 168.94);
+  --color-emerald-950: oklch(26.2% 0.051 172.552);
+
+  --color-teal-50: oklch(98.4% 0.014 180.72);
+  --color-teal-100: oklch(95.3% 0.051 180.801);
+  --color-teal-200: oklch(91% 0.096 180.426);
+  --color-teal-300: oklch(85.5% 0.138 181.071);
+  --color-teal-400: oklch(77.7% 0.152 181.912);
+  --color-teal-500: oklch(70.4% 0.14 182.503);
+  --color-teal-600: oklch(60% 0.118 184.704);
+  --color-teal-700: oklch(51.1% 0.096 186.391);
+  --color-teal-800: oklch(43.7% 0.078 188.216);
+  --color-teal-900: oklch(38.6% 0.063 188.416);
+  --color-teal-950: oklch(27.7% 0.046 192.524);
+
+  --color-cyan-50: oklch(98.4% 0.019 200.873);
+  --color-cyan-100: oklch(95.6% 0.045 203.388);
+  --color-cyan-200: oklch(91.7% 0.08 205.041);
+  --color-cyan-300: oklch(86.5% 0.127 207.078);
+  --color-cyan-400: oklch(78.9% 0.154 211.53);
+  --color-cyan-500: oklch(71.5% 0.143 215.221);
+  --color-cyan-600: oklch(60.9% 0.126 221.723);
+  --color-cyan-700: oklch(52% 0.105 223.128);
+  --color-cyan-800: oklch(45% 0.085 224.283);
+  --color-cyan-900: oklch(39.8% 0.07 227.392);
+  --color-cyan-950: oklch(30.2% 0.056 229.695);
+
+  --color-sky-50: oklch(97.7% 0.013 236.62);
+  --color-sky-100: oklch(95.1% 0.026 236.824);
+  --color-sky-200: oklch(90.1% 0.058 230.902);
+  --color-sky-300: oklch(82.8% 0.111 230.318);
+  --color-sky-400: oklch(74.6% 0.16 232.661);
+  --color-sky-500: oklch(68.5% 0.169 237.323);
+  --color-sky-600: oklch(58.8% 0.158 241.966);
+  --color-sky-700: oklch(50% 0.134 242.749);
+  --color-sky-800: oklch(44.3% 0.11 240.79);
+  --color-sky-900: oklch(39.1% 0.09 240.876);
+  --color-sky-950: oklch(29.3% 0.066 243.157);
+
+  --color-blue-50: oklch(97% 0.014 254.604);
+  --color-blue-100: oklch(93.2% 0.032 255.585);
+  --color-blue-200: oklch(88.2% 0.059 254.128);
+  --color-blue-300: oklch(80.9% 0.105 251.813);
+  --color-blue-400: oklch(70.7% 0.165 254.624);
+  --color-blue-500: oklch(62.3% 0.214 259.815);
+  --color-blue-600: oklch(54.6% 0.245 262.881);
+  --color-blue-700: oklch(48.8% 0.243 264.376);
+  --color-blue-800: oklch(42.4% 0.199 265.638);
+  --color-blue-900: oklch(37.9% 0.146 265.522);
+  --color-blue-950: oklch(28.2% 0.091 267.935);
+
+  --color-indigo-50: oklch(96.2% 0.018 272.314);
+  --color-indigo-100: oklch(93% 0.034 272.788);
+  --color-indigo-200: oklch(87% 0.065 274.039);
+  --color-indigo-300: oklch(78.5% 0.115 274.713);
+  --color-indigo-400: oklch(67.3% 0.182 276.935);
+  --color-indigo-500: oklch(58.5% 0.233 277.117);
+  --color-indigo-600: oklch(51.1% 0.262 276.966);
+  --color-indigo-700: oklch(45.7% 0.24 277.023);
+  --color-indigo-800: oklch(39.8% 0.195 277.366);
+  --color-indigo-900: oklch(35.9% 0.144 278.697);
+  --color-indigo-950: oklch(25.7% 0.09 281.288);
+
+  --color-violet-50: oklch(96.9% 0.016 293.756);
+  --color-violet-100: oklch(94.3% 0.029 294.588);
+  --color-violet-200: oklch(89.4% 0.057 293.283);
+  --color-violet-300: oklch(81.1% 0.111 293.571);
+  --color-violet-400: oklch(70.2% 0.183 293.541);
+  --color-violet-500: oklch(60.6% 0.25 292.717);
+  --color-violet-600: oklch(54.1% 0.281 293.009);
+  --color-violet-700: oklch(49.1% 0.27 292.581);
+  --color-violet-800: oklch(43.2% 0.232 292.759);
+  --color-violet-900: oklch(38% 0.189 293.745);
+  --color-violet-950: oklch(28.3% 0.141 291.089);
+
+  --color-purple-50: oklch(97.7% 0.014 308.299);
+  --color-purple-100: oklch(94.6% 0.033 307.174);
+  --color-purple-200: oklch(90.2% 0.063 306.703);
+  --color-purple-300: oklch(82.7% 0.119 306.383);
+  --color-purple-400: oklch(71.4% 0.203 305.504);
+  --color-purple-500: oklch(62.7% 0.265 303.9);
+  --color-purple-600: oklch(55.8% 0.288 302.321);
+  --color-purple-700: oklch(49.6% 0.265 301.924);
+  --color-purple-800: oklch(43.8% 0.218 303.724);
+  --color-purple-900: oklch(38.1% 0.176 304.987);
+  --color-purple-950: oklch(29.1% 0.149 302.717);
+
+  --color-fuchsia-50: oklch(97.7% 0.017 320.058);
+  --color-fuchsia-100: oklch(95.2% 0.037 318.852);
+  --color-fuchsia-200: oklch(90.3% 0.076 319.62);
+  --color-fuchsia-300: oklch(83.3% 0.145 321.434);
+  --color-fuchsia-400: oklch(74% 0.238 322.16);
+  --color-fuchsia-500: oklch(66.7% 0.295 322.15);
+  --color-fuchsia-600: oklch(59.1% 0.293 322.896);
+  --color-fuchsia-700: oklch(51.8% 0.253 323.949);
+  --color-fuchsia-800: oklch(45.2% 0.211 324.591);
+  --color-fuchsia-900: oklch(40.1% 0.17 325.612);
+  --color-fuchsia-950: oklch(29.3% 0.136 325.661);
+
+  --color-pink-50: oklch(97.1% 0.014 343.198);
+  --color-pink-100: oklch(94.8% 0.028 342.258);
+  --color-pink-200: oklch(89.9% 0.061 343.231);
+  --color-pink-300: oklch(82.3% 0.12 346.018);
+  --color-pink-400: oklch(71.8% 0.202 349.761);
+  --color-pink-500: oklch(65.6% 0.241 354.308);
+  --color-pink-600: oklch(59.2% 0.249 0.584);
+  --color-pink-700: oklch(52.5% 0.223 3.958);
+  --color-pink-800: oklch(45.9% 0.187 3.815);
+  --color-pink-900: oklch(40.8% 0.153 2.432);
+  --color-pink-950: oklch(28.4% 0.109 3.907);
+
+  --color-rose-50: oklch(96.9% 0.015 12.422);
+  --color-rose-100: oklch(94.1% 0.03 12.58);
+  --color-rose-200: oklch(89.2% 0.058 10.001);
+  --color-rose-300: oklch(81% 0.117 11.638);
+  --color-rose-400: oklch(71.2% 0.194 13.428);
+  --color-rose-500: oklch(64.5% 0.246 16.439);
+  --color-rose-600: oklch(58.6% 0.253 17.585);
+  --color-rose-700: oklch(51.4% 0.222 16.935);
+  --color-rose-800: oklch(45.5% 0.188 13.697);
+  --color-rose-900: oklch(41% 0.159 10.272);
+  --color-rose-950: oklch(27.1% 0.105 12.094);
+
+  --color-slate-50: oklch(98.4% 0.003 247.858);
+  --color-slate-100: oklch(96.8% 0.007 247.896);
+  --color-slate-200: oklch(92.9% 0.013 255.508);
+  --color-slate-300: oklch(86.9% 0.022 252.894);
+  --color-slate-400: oklch(70.4% 0.04 256.788);
+  --color-slate-500: oklch(55.4% 0.046 257.417);
+  --color-slate-600: oklch(44.6% 0.043 257.281);
+  --color-slate-700: oklch(37.2% 0.044 257.287);
+  --color-slate-800: oklch(27.9% 0.041 260.031);
+  --color-slate-900: oklch(20.8% 0.042 265.755);
+  --color-slate-950: oklch(12.9% 0.042 264.695);
+
+  --color-gray-50: oklch(98.5% 0.002 247.839);
+  --color-gray-100: oklch(96.7% 0.003 264.542);
+  --color-gray-200: oklch(92.8% 0.006 264.531);
+  --color-gray-300: oklch(87.2% 0.01 258.338);
+  --color-gray-400: oklch(70.7% 0.022 261.325);
+  --color-gray-500: oklch(55.1% 0.027 264.364);
+  --color-gray-600: oklch(44.6% 0.03 256.802);
+  --color-gray-700: oklch(37.3% 0.034 259.733);
+  --color-gray-800: oklch(27.8% 0.033 256.848);
+  --color-gray-900: oklch(21% 0.034 264.665);
+  --color-gray-950: oklch(13% 0.028 261.692);
+
+  --color-zinc-50: oklch(98.5% 0 0);
+  --color-zinc-100: oklch(96.7% 0.001 286.375);
+  --color-zinc-200: oklch(92% 0.004 286.32);
+  --color-zinc-300: oklch(87.1% 0.006 286.286);
+  --color-zinc-400: oklch(70.5% 0.015 286.067);
+  --color-zinc-500: oklch(55.2% 0.016 285.938);
+  --color-zinc-600: oklch(44.2% 0.017 285.786);
+  --color-zinc-700: oklch(37% 0.013 285.805);
+  --color-zinc-800: oklch(27.4% 0.006 286.033);
+  --color-zinc-900: oklch(21% 0.006 285.885);
+  --color-zinc-950: oklch(14.1% 0.005 285.823);
+
+  --color-neutral-50: oklch(98.5% 0 0);
+  --color-neutral-100: oklch(97% 0 0);
+  --color-neutral-200: oklch(92.2% 0 0);
+  --color-neutral-300: oklch(87% 0 0);
+  --color-neutral-400: oklch(70.8% 0 0);
+  --color-neutral-500: oklch(55.6% 0 0);
+  --color-neutral-600: oklch(43.9% 0 0);
+  --color-neutral-700: oklch(37.1% 0 0);
+  --color-neutral-800: oklch(26.9% 0 0);
+  --color-neutral-900: oklch(20.5% 0 0);
+  --color-neutral-950: oklch(14.5% 0 0);
+
+  --color-stone-50: oklch(98.5% 0.001 106.423);
+  --color-stone-100: oklch(97% 0.001 106.424);
+  --color-stone-200: oklch(92.3% 0.003 48.717);
+  --color-stone-300: oklch(86.9% 0.005 56.366);
+  --color-stone-400: oklch(70.9% 0.01 56.259);
+  --color-stone-500: oklch(55.3% 0.013 58.071);
+  --color-stone-600: oklch(44.4% 0.011 73.639);
+  --color-stone-700: oklch(37.4% 0.01 67.558);
+  --color-stone-800: oklch(26.8% 0.007 34.298);
+  --color-stone-900: oklch(21.6% 0.006 56.043);
+  --color-stone-950: oklch(14.7% 0.004 49.25);
+
+  --color-mauve-50: oklch(98.5% 0 0);
+  --color-mauve-100: oklch(96% 0.003 325.6);
+  --color-mauve-200: oklch(92.2% 0.005 325.62);
+  --color-mauve-300: oklch(86.5% 0.012 325.68);
+  --color-mauve-400: oklch(71.1% 0.019 323.02);
+  --color-mauve-500: oklch(54.2% 0.034 322.5);
+  --color-mauve-600: oklch(43.5% 0.029 321.78);
+  --color-mauve-700: oklch(36.4% 0.029 323.89);
+  --color-mauve-800: oklch(26.3% 0.024 320.12);
+  --color-mauve-900: oklch(21.2% 0.019 322.12);
+  --color-mauve-950: oklch(14.5% 0.008 326);
+
+  --color-olive-50: oklch(98.8% 0.003 106.5);
+  --color-olive-100: oklch(96.6% 0.005 106.5);
+  --color-olive-200: oklch(93% 0.007 106.5);
+  --color-olive-300: oklch(88% 0.011 106.6);
+  --color-olive-400: oklch(73.7% 0.021 106.9);
+  --color-olive-500: oklch(58% 0.031 107.3);
+  --color-olive-600: oklch(46.6% 0.025 107.3);
+  --color-olive-700: oklch(39.4% 0.023 107.4);
+  --color-olive-800: oklch(28.6% 0.016 107.4);
+  --color-olive-900: oklch(22.8% 0.013 107.4);
+  --color-olive-950: oklch(15.3% 0.006 107.1);
+
+  --color-mist-50: oklch(98.7% 0.002 197.1);
+  --color-mist-100: oklch(96.3% 0.002 197.1);
+  --color-mist-200: oklch(92.5% 0.005 214.3);
+  --color-mist-300: oklch(87.2% 0.007 219.6);
+  --color-mist-400: oklch(72.3% 0.014 214.4);
+  --color-mist-500: oklch(56% 0.021 213.5);
+  --color-mist-600: oklch(45% 0.017 213.2);
+  --color-mist-700: oklch(37.8% 0.015 216);
+  --color-mist-800: oklch(27.5% 0.011 216.9);
+  --color-mist-900: oklch(21.8% 0.008 223.9);
+  --color-mist-950: oklch(14.8% 0.004 228.8);
+
+  --color-taupe-50: oklch(98.6% 0.002 67.8);
+  --color-taupe-100: oklch(96% 0.002 17.2);
+  --color-taupe-200: oklch(92.2% 0.005 34.3);
+  --color-taupe-300: oklch(86.8% 0.007 39.5);
+  --color-taupe-400: oklch(71.4% 0.014 41.2);
+  --color-taupe-500: oklch(54.7% 0.021 43.1);
+  --color-taupe-600: oklch(43.8% 0.017 39.3);
+  --color-taupe-700: oklch(36.7% 0.016 35.7);
+  --color-taupe-800: oklch(26.8% 0.011 36.5);
+  --color-taupe-900: oklch(21.4% 0.009 43.1);
+  --color-taupe-950: oklch(14.7% 0.004 49.3);
+
+  --color-black: #000;
+  --color-white: #fff;
+
+  --spacing: 0.25rem;
+
+  --breakpoint-sm: 40rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-xl: 80rem;
+  --breakpoint-2xl: 96rem;
+
+  --container-3xs: 16rem;
+  --container-2xs: 18rem;
+  --container-xs: 20rem;
+  --container-sm: 24rem;
+  --container-md: 28rem;
+  --container-lg: 32rem;
+  --container-xl: 36rem;
+  --container-2xl: 42rem;
+  --container-3xl: 48rem;
+  --container-4xl: 56rem;
+  --container-5xl: 64rem;
+  --container-6xl: 72rem;
+  --container-7xl: 80rem;
+
+  --text-xs: 0.75rem;
+  --text-xs--line-height: calc(1 / 0.75);
+  --text-sm: 0.875rem;
+  --text-sm--line-height: calc(1.25 / 0.875);
+  --text-base: 1rem;
+  --text-base--line-height: calc(1.5 / 1);
+  --text-lg: 1.125rem;
+  --text-lg--line-height: calc(1.75 / 1.125);
+  --text-xl: 1.25rem;
+  --text-xl--line-height: calc(1.75 / 1.25);
+  --text-2xl: 1.5rem;
+  --text-2xl--line-height: calc(2 / 1.5);
+  --text-3xl: 1.875rem;
+  --text-3xl--line-height: calc(2.25 / 1.875);
+  --text-4xl: 2.25rem;
+  --text-4xl--line-height: calc(2.5 / 2.25);
+  --text-5xl: 3rem;
+  --text-5xl--line-height: 1;
+  --text-6xl: 3.75rem;
+  --text-6xl--line-height: 1;
+  --text-7xl: 4.5rem;
+  --text-7xl--line-height: 1;
+  --text-8xl: 6rem;
+  --text-8xl--line-height: 1;
+  --text-9xl: 8rem;
+  --text-9xl--line-height: 1;
+
+  --font-weight-thin: 100;
+  --font-weight-extralight: 200;
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+  --font-weight-black: 900;
+
+  --tracking-tighter: -0.05em;
+  --tracking-tight: -0.025em;
+  --tracking-normal: 0em;
+  --tracking-wide: 0.025em;
+  --tracking-wider: 0.05em;
+  --tracking-widest: 0.1em;
+
+  --leading-tight: 1.25;
+  --leading-snug: 1.375;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.625;
+  --leading-loose: 2;
+
+  --radius-xs: 0.125rem;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+  --radius-3xl: 1.5rem;
+  --radius-4xl: 2rem;
+
+  --shadow-2xs: 0 1px rgb(0 0 0 / 0.05);
+  --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+
+  --inset-shadow-2xs: inset 0 1px rgb(0 0 0 / 0.05);
+  --inset-shadow-xs: inset 0 1px 1px rgb(0 0 0 / 0.05);
+  --inset-shadow-sm: inset 0 2px 4px rgb(0 0 0 / 0.05);
+
+  --drop-shadow-xs: 0 1px 1px rgb(0 0 0 / 0.05);
+  --drop-shadow-sm: 0 1px 2px rgb(0 0 0 / 0.15);
+  --drop-shadow-md: 0 3px 3px rgb(0 0 0 / 0.12);
+  --drop-shadow-lg: 0 4px 4px rgb(0 0 0 / 0.15);
+  --drop-shadow-xl: 0 9px 7px rgb(0 0 0 / 0.1);
+  --drop-shadow-2xl: 0 25px 25px rgb(0 0 0 / 0.15);
+
+  --text-shadow-2xs: 0px 1px 0px rgb(0 0 0 / 0.15);
+  --text-shadow-xs: 0px 1px 1px rgb(0 0 0 / 0.2);
+  --text-shadow-sm:
+    0px 1px 0px rgb(0 0 0 / 0.075), 0px 1px 1px rgb(0 0 0 / 0.075), 0px 2px 2px rgb(0 0 0 / 0.075);
+  --text-shadow-md:
+    0px 1px 1px rgb(0 0 0 / 0.1), 0px 1px 2px rgb(0 0 0 / 0.1), 0px 2px 4px rgb(0 0 0 / 0.1);
+  --text-shadow-lg:
+    0px 1px 2px rgb(0 0 0 / 0.1), 0px 3px 2px rgb(0 0 0 / 0.1), 0px 4px 8px rgb(0 0 0 / 0.1);
+
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+
+  --animate-spin: spin 1s linear infinite;
+  --animate-ping: ping 1s cubic-bezier(0, 0, 0.2, 1) infinite;
+  --animate-pulse: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-bounce: bounce 1s infinite;
+
+  @keyframes spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  @keyframes ping {
+    75%,
+    100% {
+      transform: scale(2);
+      opacity: 0;
+    }
+  }
+
+  @keyframes pulse {
+    50% {
+      opacity: 0.5;
+    }
+  }
+
+  @keyframes bounce {
+    0%,
+    100% {
+      transform: translateY(-25%);
+      animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+    }
+
+    50% {
+      transform: none;
+      animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+    }
+  }
+
+  --blur-xs: 4px;
+  --blur-sm: 8px;
+  --blur-md: 12px;
+  --blur-lg: 16px;
+  --blur-xl: 24px;
+  --blur-2xl: 40px;
+  --blur-3xl: 64px;
+
+  --perspective-dramatic: 100px;
+  --perspective-near: 300px;
+  --perspective-normal: 500px;
+  --perspective-midrange: 800px;
+  --perspective-distant: 1200px;
+
+  --aspect-video: 16 / 9;
+
+  --default-transition-duration: 150ms;
+  --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  --default-font-family: --theme(--font-sans, initial);
+  --default-font-feature-settings: --theme(--font-sans--font-feature-settings, initial);
+  --default-font-variation-settings: --theme(--font-sans--font-variation-settings, initial);
+  --default-mono-font-family: --theme(--font-mono, initial);
+  --default-mono-font-feature-settings: --theme(--font-mono--font-feature-settings, initial);
+  --default-mono-font-variation-settings: --theme(--font-mono--font-variation-settings, initial);
+}
+
+/* Deprecated */
+@theme default inline reference {
+  --blur: 8px;
+  --shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --shadow-inner: inset 0 2px 4px 0 rgb(0 0 0 / 0.05);
+  --drop-shadow: 0 1px 2px rgb(0 0 0 / 0.1), 0 1px 1px rgb(0 0 0 / 0.06);
+  --radius: 0.25rem;
+  --max-width-prose: 65ch;
+}
+ 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\node_modules\tailwindcss\utilities.css 
+============================== 
+@tailwind utilities;
+ 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\node_modules\tslib\tslib.es6.html 
+============================== 
+<script src="tslib.es6.js"></script> 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\node_modules\tslib\tslib.html 
+============================== 
+<script src="tslib.js"></script> 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\App.css 
+============================== 
+.counter {
+  font-size: 16px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: var(--accent);
+  background: var(--accent-bg);
+  border: 2px solid transparent;
+  transition: border-color 0.3s;
+  margin-bottom: 24px;
+
+  &:hover {
+    border-color: var(--accent-border);
+  }
+  &:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+.hero {
+  position: relative;
+
+  .base,
+  .framework,
+  .vite {
+    inset-inline: 0;
+    margin: 0 auto;
+  }
+
+  .base {
+    width: 170px;
+    position: relative;
+    z-index: 0;
+  }
+
+  .framework,
+  .vite {
+    position: absolute;
+  }
+
+  .framework {
+    z-index: 1;
+    top: 34px;
+    height: 28px;
+    transform: perspective(2000px) rotateZ(300deg) rotateX(44deg) rotateY(39deg)
+      scale(1.4);
+  }
+
+  .vite {
+    z-index: 0;
+    top: 107px;
+    height: 26px;
+    width: auto;
+    transform: perspective(2000px) rotateZ(300deg) rotateX(40deg) rotateY(39deg)
+      scale(0.8);
+  }
+}
+
+#center {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  place-content: center;
+  place-items: center;
+  flex-grow: 1;
+
+  @media (max-width: 1024px) {
+    padding: 32px 20px 24px;
+    gap: 18px;
+  }
+}
+
+#next-steps {
+  display: flex;
+  border-top: 1px solid var(--border);
+  text-align: left;
+
+  & > div {
+    flex: 1 1 0;
+    padding: 32px;
+    @media (max-width: 1024px) {
+      padding: 24px 20px;
+    }
+  }
+
+  .icon {
+    margin-bottom: 16px;
+    width: 22px;
+    height: 22px;
+  }
+
+  @media (max-width: 1024px) {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+#docs {
+  border-right: 1px solid var(--border);
+
+  @media (max-width: 1024px) {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+}
+
+#next-steps ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 8px;
+  margin: 32px 0 0;
+
+  .logo {
+    height: 18px;
+  }
+
+  a {
+    color: var(--text-h);
+    font-size: 16px;
+    border-radius: 6px;
+    background: var(--social-bg);
+    display: flex;
+    padding: 6px 12px;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    transition: box-shadow 0.3s;
+
+    &:hover {
+      box-shadow: var(--shadow);
+    }
+    .button-icon {
+      height: 18px;
+      width: 18px;
+    }
+  }
+
+  @media (max-width: 1024px) {
+    margin-top: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    li {
+      flex: 1 1 calc(50% - 8px);
+    }
+
+    a {
+      width: 100%;
+      justify-content: center;
+      box-sizing: border-box;
+    }
+  }
+}
+
+#spacer {
+  height: 88px;
+  border-top: 1px solid var(--border);
+  @media (max-width: 1024px) {
+    height: 48px;
+  }
+}
+
+.ticks {
+  position: relative;
+  width: 100%;
+
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    top: -4.5px;
+    border: 5px solid transparent;
+  }
+
+  &::before {
+    left: 0;
+    border-left-color: var(--border);
+  }
+  &::after {
+    right: 0;
+    border-right-color: var(--border);
+  }
+}
+ 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\index.css 
+============================== 
+@import "tailwindcss";
+
+@theme {
+  --color-cyber-bg: #030712;
+  --color-cyber-neon: #06b6d4;
+  --color-cyber-accent: #3b82f6;
+  --color-light-bg: #f8fafc;
+  --color-light-surface: #ffffff;
+  --color-light-text: #1e293b;
+  --color-light-muted: #64748b;
+  --color-light-accent: #0ea5e9;
+  --color-light-neon: #06b6d4;
+  --color-light-border: #e2e8f0;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #030712;
+    color: white;
+  }
+  
+  html.light {
+    background-color: #f8fafc;
+    color: #1e293b;
+  }
+  
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+/* DARK MODE (Default) */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.02);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.7);
+}
+
+.neon-text {
+  text-shadow: 0 0 15px rgba(6, 182, 212, 0.4);
+}
+
+/* LIGHT MODE */
+html.light .glass-panel {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(203, 213, 225, 0.5);
+  box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.08);
+}
+
+html.light .neon-text {
+  text-shadow: 0 0 20px rgba(6, 182, 212, 0.2);
+}
+
+/* ANIMASI */
+@keyframes pulse-soft {
+  0%, 100% { opacity: 0.8; }
+  50% { opacity: 1; }
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.2; }
+  50% { opacity: 0.6; }
+}
+
+/* Glitch Effect */
+.glitch-text {
+  position: relative;
+  display: inline-block;
+}
+
+.glitch-text::before,
+.glitch-text::after {
+  content: attr(data-text);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, #06b6d4, #0ea5e9);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  opacity: 0;
+}
+
+.glitch-text:hover::before {
+  animation: glitch-1 0.5s infinite linear alternate-reverse;
+  clip-path: polygon(0 0, 100% 0, 100% 45%, 0 45%);
+  opacity: 1;
+}
+
+.glitch-text:hover::after {
+  animation: glitch-2 0.5s infinite linear alternate-reverse;
+  clip-path: polygon(0 55%, 100% 55%, 100% 100%, 0 100%);
+  opacity: 1;
+}
+
+@keyframes glitch-1 {
+  0%, 100% { transform: none; }
+  50% { transform: translate(-5px, 2px); }
+}
+
+@keyframes glitch-2 {
+  0%, 100% { transform: none; }
+  50% { transform: translate(5px, -2px); }
+}
+
+/* Scanning line */
+@keyframes scan {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100%); }
+}
+
+.animate-scan {
+  animation: scan 3s ease-in-out infinite;
+} 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\App.jsx 
+============================== 
+import { AdminProvider, useAdmin } from './contexts/AdminContext';
+import Navbar from './components/ui/Navbar';
+import CyberGrid from './components/ui/CyberGrid';
+import Scene from './components/3d/Scene';
+import LightScene from './components/3d/LightScene';
+import Hero from './components/sections/Hero';
+import About from './components/sections/About';
+import Skills from './components/sections/Skills';
+import Projects from './components/sections/Projects';
+import Timeline from './components/sections/Timeline';
+import AdminLogin from './components/admin/AdminLogin';
+import AdminDashboard from './components/admin/AdminDashboard';
+
+function PortfolioApp() {
+  const { footer, theme } = useAdmin();
+  const isLight = theme === 'light';
+
+  return (
+    <main className={`relative font-sans bg-transparent overflow-x-hidden ${
+      isLight ? 'text-slate-800 selection:bg-sky-500 selection:text-white' : 'text-white selection:bg-cyber-neon selection:text-black'
+    }`}>
+      <CyberGrid />
+      {/* Dark Mode: Scene 3D dengan partikel neon, Light Mode: Scene 3D dengan partikel abu-abu */}
+      {isLight ? <LightScene /> : <Scene />}
+      <Navbar />
+
+      <div className="relative z-10 bg-transparent">
+        <Hero />
+        <About />
+        <Skills />
+        <Projects />
+        <Timeline />
+
+        <footer className={`py-20 text-center border-t backdrop-blur-sm relative ${
+          isLight ? 'border-slate-200 bg-white/50' : 'border-white/5'
+        }`}>
+          <div className={`absolute inset-0 pointer-events-none ${
+            isLight ? 'bg-gradient-to-t from-sky-100/50 to-transparent' : 'bg-gradient-to-t from-cyber-neon/5 to-transparent'
+          }`}></div>
+          <div className="relative z-10">
+            <h2 className={`font-mono mb-4 tracking-widest ${isLight ? 'text-slate-400' : 'text-gray-400'}`}>{footer.title}</h2>
+            <a href={`mailto:${footer.email}`} className={`font-bold text-2xl hover:neon-text transition-all inline-block ${
+              isLight ? 'text-sky-500' : 'text-cyber-neon'
+            }`}>{footer.email}</a>
+            <div className="flex justify-center gap-8 mt-8">
+              <a href={footer.linkedin} target="_blank" rel="noopener noreferrer" className={`font-mono text-sm hover:scale-110 transform inline-block transition-all ${
+                isLight ? 'text-slate-400 hover:text-sky-500' : 'text-gray-500 hover:text-cyber-neon'
+              }`}>◈ LINKEDIN</a>
+              <a href={footer.github} target="_blank" rel="noopener noreferrer" className={`font-mono text-sm hover:scale-110 transform inline-block transition-all ${
+                isLight ? 'text-slate-400 hover:text-sky-500' : 'text-gray-500 hover:text-cyber-neon'
+              }`}>◈ GITHUB</a>
+              <a href={footer.whatsapp} target="_blank" rel="noopener noreferrer" className={`font-mono text-sm hover:scale-110 transform inline-block transition-all ${
+                isLight ? 'text-slate-400 hover:text-green-500' : 'text-gray-500 hover:text-green-400'
+              }`}>◈ WHATSAPP</a>
+            </div>
+            <p className={`text-xs font-mono mt-10 ${isLight ? 'text-slate-400' : 'text-gray-600'}`}>{footer.copyright}</p>
+          </div>
+        </footer>
+      </div>
+
+      <a href={footer.whatsapp} target="_blank" rel="noopener noreferrer"
+        className="fixed bottom-8 right-8 z-40 w-14 h-14 bg-green-500 rounded-full flex items-center justify-center shadow-lg hover:bg-green-400 transition-all duration-300 hover:scale-110 animate-pulse-soft"
+        title="Chat on WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" className="w-7 h-7">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347"/>
+        </svg>
+      </a>
+    </main>
+  );
+}
+
+export default function App() {
+  const path = window.location.pathname;
+
+  if (path === '/admin' || path.startsWith('/admin')) {
+    return (
+      <AdminProvider>
+        <AdminRouter />
+      </AdminProvider>
+    );
+  }
+
+  return (
+    <AdminProvider>
+      <PortfolioApp />
+    </AdminProvider>
+  );
+}
+
+function AdminRouter() {
+  const { isAdmin } = useAdmin();
+  return isAdmin ? <AdminDashboard /> : <AdminLogin />;
+} 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\main.jsx 
+============================== 
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './index.css'
+import App from './App.jsx'
+
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+)
+ 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\components\3d\LightParticles.jsx 
+============================== 
+import { useRef, useMemo } from "react";
+import { useFrame } from "@react-three/fiber";
+import * as THREE from "three";
+
+export default function LightParticles({ count = 5000 }) {
+  const mesh = useRef();
+
+  const particlesPosition = useMemo(() => {
+    const positions = new Float32Array(count * 3);
+    for (let i = 0; i < count; i++) {
+      const x = (window.Math.random() - 0.5) * 20;
+      const y = (window.Math.random() - 0.5) * 20;
+      const z = (window.Math.random() - 0.5) * 20;
+      positions[i * 3] = x;
+      positions[i * 3 + 1] = y;
+      positions[i * 3 + 2] = z;
+    }
+    return positions;
+  }, [count]);
+
+  useFrame((state) => {
+    const time = state.clock.elapsedTime;
+    if (mesh.current) {
+      mesh.current.rotation.y = time * 0.05;  // SAMA SEPERTI DARK MODE
+      mesh.current.rotation.x = time * 0.02;  // SAMA SEPERTI DARK MODE
+    }
+  });
+
+  return (
+    <points ref={mesh}>
+      <bufferGeometry>
+        <bufferAttribute
+          attach="attributes-position"
+          count={particlesPosition.length / 3}
+          array={particlesPosition}
+          itemSize={3}
+        />
+      </bufferGeometry>
+      <pointsMaterial
+        size={0.03}          // SAMA SEPERTI DARK MODE
+        color="#64748b"      // Slate-500 (abu-abu medium, lebih terlihat)
+        transparent
+        opacity={0.6}        // SAMA SEPERTI DARK MODE
+        sizeAttenuation
+        blending={THREE.AdditiveBlending}
+      />
+    </points>
+  );
+} 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\components\3d\LightScene.jsx 
+============================== 
+import { Canvas } from '@react-three/fiber';
+import { Preload } from '@react-three/drei';
+import LightParticles from './LightParticles';
+
+export default function LightScene() {
+  return (
+    <div className="fixed top-0 left-0 w-full h-full -z-10" style={{ background: 'transparent' }}>
+      <Canvas camera={{ position: [0, 0, 5], fov: 60 }} gl={{ alpha: true }}>
+        <ambientLight intensity={0.8} />
+        <LightParticles count={5000} />
+        <fog attach="fog" args={['#f8fafc', 5, 15]} />
+        <Preload all />
+      </Canvas>
+    </div>
+  );
+} 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\components\3d\Particles.jsx 
+============================== 
+import { useRef, useMemo } from "react";
+import { useFrame } from "@react-three/fiber";
+import * as THREE from "three";
+
+export default function Particles({ count = 5000 }) {
+  const mesh = useRef();
+
+  const particlesPosition = useMemo(() => {
+    const positions = new Float32Array(count * 3);
+    for (let i = 0; i < count; i++) {
+      const x = (window.Math.random() - 0.5) * 20;
+      const y = (window.Math.random() - 0.5) * 20;
+      const z = (window.Math.random() - 0.5) * 20;
+
+      positions[i * 3] = x;
+      positions[i * 3 + 1] = y;
+      positions[i * 3 + 2] = z;
+    }
+    return positions;
+  }, [count]);
+
+  useFrame((state) => {
+    const time = state.clock.elapsedTime; // ✅ FIX
+    if (mesh.current) {
+      mesh.current.rotation.y = time * 0.05;
+      mesh.current.rotation.x = time * 0.02;
+    }
+  });
+
+  return (
+    <points ref={mesh}>
+      <bufferGeometry>
+        <bufferAttribute
+          attach="attributes-position"
+          count={particlesPosition.length / 3}
+          array={particlesPosition}
+          itemSize={3}
+        />
+      </bufferGeometry>
+      <pointsMaterial
+        size={0.03}
+        color="#06b6d4"
+        transparent
+        opacity={0.6}
+        sizeAttenuation
+        blending={THREE.AdditiveBlending}
+      />
+    </points>
+  );
+} 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\components\3d\Scene.jsx 
+============================== 
+import { Canvas } from '@react-three/fiber';
+import { Preload } from '@react-three/drei';
+import Particles from './Particles';
+
+export default function Scene() {
+  return (
+    /* -z-10 dan fixed sudah benar untuk posisi di paling belakang */
+    <div className="fixed top-0 left-0 w-full h-full -z-10 bg-cyber-bg">
+      <Canvas camera={{ position: [0, 0, 5], fov: 60 }}>
+        <ambientLight intensity={0.5} />
+        <Particles />
+        <fog attach="fog" args={['#030712', 5, 15]} />
+        <Preload all />
+      </Canvas>
+    </div>
+  );
+} 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\components\admin\AdminDashboard.jsx 
+============================== 
+import { useState } from 'react';
+import { useAdmin } from '../../contexts/AdminContext';
+import HeroEditor from './editors/HeroEditor';
+import AboutEditor from './editors/AboutEditor';
+import SkillsEditor from './editors/SkillsEditor';
+import ProjectsEditor from './editors/ProjectsEditor';
+import TimelineEditor from './editors/TimelineEditor';
+import FooterEditor from './editors/FooterEditor';
+
+const sections = [
+  { key: 'hero', label: '🏠 Hero' },
+  { key: 'about', label: '👤 About' },
+  { key: 'skills', label: '⚡ Skills' },
+  { key: 'projects', label: '📁 Projects' },
+  { key: 'timeline', label: '📅 Timeline' },
+  { key: 'footer', label: '📧 Footer' }
+];
+
+const editors = {
+  hero: HeroEditor,
+  about: AboutEditor,
+  skills: SkillsEditor,
+  projects: ProjectsEditor,
+  timeline: TimelineEditor,
+  footer: FooterEditor
+};
+
+export default function AdminDashboard() {
+  const [selected, setSelected] = useState('hero');
+  const { logout, resetAll } = useAdmin();
+  const EditorComponent = editors[selected];
+
+  return (
+    <div className="min-h-screen bg-cyber-bg flex">
+      <div className="w-64 bg-black/30 border-r border-white/5 p-6 flex flex-col fixed h-full">
+        <h3 className="text-cyber-neon font-mono font-bold text-lg mb-8">&lt;ADMIN /&gt;</h3>
+        <nav className="space-y-1 flex-1">
+          {sections.map(s => (
+            <button key={s.key} onClick={() => setSelected(s.key)}
+              className={`w-full text-left px-4 py-3 rounded-xl font-mono text-sm transition-all ${selected === s.key ? 'bg-cyber-neon/20 text-cyber-neon border border-cyber-neon/30' : 'text-gray-400 hover:text-white hover:bg-white/5'}`}>
+              {s.label}
+            </button>
+          ))}
+        </nav>
+        <div className="space-y-2 pt-6 border-t border-white/5">
+          <a href="/" className="block text-center px-4 py-2 bg-white/5 text-gray-400 rounded-xl font-mono text-xs hover:bg-white/10">← View Site</a>
+          <button onClick={resetAll} className="w-full px-4 py-2 bg-red-500/10 text-red-400 rounded-xl font-mono text-xs hover:bg-red-500/20">↺ Reset</button>
+          <button onClick={logout} className="w-full px-4 py-2 bg-white/5 text-gray-400 rounded-xl font-mono text-xs hover:bg-white/10">🚪 Logout</button>
+        </div>
+      </div>
+      <div className="flex-1 ml-64 p-8 overflow-y-auto min-h-screen">
+        <EditorComponent />
+      </div>
+    </div>
+  );
+} 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\components\admin\AdminEditor.jsx 
+============================== 
+import { useState, useEffect } from 'react';
+import { useAdmin } from '../../contexts/AdminContext';
+
+export default function AdminEditor({ section, data }) {
+  const { updateSection } = useAdmin();
+  const [editedData, setEditedData] = useState({});
+  const [saved, setSaved] = useState(false);
+
+  useEffect(() => {
+    if (data) setEditedData({ ...data });
+  }, [section, data]);
+
+  const handleChange = (field, value) => {
+    setEditedData(prev => ({ ...prev, [field]: value }));
+  };
+
+  const handleSave = () => {
+    updateSection(section, editedData);
+    setSaved(true);
+    setTimeout(() => setSaved(false), 2000);
+  };
+
+  if (!data || Object.keys(editedData).length === 0) {
+    return <div className="text-center py-20 text-gray-500 font-mono">Loading editor...</div>;
+  }
+
+  const renderField = (key, value) => {
+    const label = key.replace(/([A-Z0-9])/g, ' $1').trim().replace(/\b\w/g, l => l.toUpperCase());
+
+    if (typeof value === 'string' && (value.startsWith('[') || value.startsWith('{'))) {
+      return (
+        <div key={key} className="space-y-3">
+          <label className="text-cyber-neon font-mono text-xs uppercase tracking-widest block">
+            {label} <span className="text-gray-500">(JSON)</span>
+          </label>
+          <textarea value={value} onChange={(e) => handleChange(key, e.target.value)}
+            className="w-full bg-black/30 border border-white/10 rounded-xl px-4 py-3 text-gray-300 focus:border-cyber-neon focus:outline-none transition-all font-mono text-xs min-h-[200px] resize-y"
+            rows={10} spellCheck={false} />
+        </div>
+      );
+    }
+
+    if (typeof value === 'string' && value.length > 80) {
+      return (
+        <div key={key} className="space-y-2">
+          <label className="text-gray-400 font-mono text-xs uppercase tracking-wider block">{label}</label>
+          <textarea value={value} onChange={(e) => handleChange(key, e.target.value)}
+            className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:border-cyber-neon focus:outline-none transition-all font-mono text-sm min-h-[80px] resize-y" rows={3} />
+        </div>
+      );
+    }
+
+    return (
+      <div key={key} className="space-y-2">
+        <label className="text-gray-400 font-mono text-xs uppercase tracking-wider block">{label}</label>
+        <input type="text" value={value || ''} onChange={(e) => handleChange(key, e.target.value)}
+          className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:border-cyber-neon focus:outline-none transition-all font-mono text-sm" />
+      </div>
+    );
+  };
+
+  return (
+    <div className="max-w-4xl">
+      <div className="flex items-center justify-between mb-8 sticky top-0 bg-cyber-bg/80 backdrop-blur-md py-4 z-10">
+        <h2 className="text-2xl font-bold">Edit <span className="text-cyber-neon capitalize">{section}</span></h2>
+        <button onClick={handleSave}
+          className={`px-8 py-3 rounded-xl font-bold tracking-wider transition-all text-sm ${saved ? 'bg-green-500 text-white' : 'bg-cyber-neon text-cyber-bg hover:bg-cyber-neon/80'}`}>
+          {saved ? '✓ SAVED!' : '💾 SAVE CHANGES'}
+        </button>
+      </div>
+      <div className="glass-panel p-8 rounded-2xl space-y-6">
+        {Object.entries(editedData).map(([key, value]) => renderField(key, value))}
+      </div>
+    </div>
+  );
+} 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\components\admin\AdminLogin.jsx 
+============================== 
+import { useState } from 'react';
+import { useAdmin } from '../../contexts/AdminContext';
+
+export default function AdminLogin() {
+  const [password, setPassword] = useState('');
+  const [error, setError] = useState('');
+  const { login } = useAdmin();
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    if (!login(password)) {
+      setError('Wrong password!');
+      setTimeout(() => setError(''), 2000);
+    }
+  };
+
+  return (
+    <div className="min-h-screen flex items-center justify-center bg-cyber-bg p-6">
+      <div className="glass-panel p-10 rounded-3xl w-full max-w-md">
+        <div className="text-center mb-8">
+          <div className="text-4xl mb-4">🔐</div>
+          <h2 className="text-2xl font-bold"><span className="text-cyber-neon">Admin</span> Portal</h2>
+          <p className="text-gray-500 font-mono text-xs mt-2">Restricted Access</p>
+        </div>
+        <form onSubmit={handleSubmit} className="space-y-6">
+          <input type="password" value={password} onChange={(e) => setPassword(e.target.value)}
+            className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:border-cyber-neon focus:outline-none transition-all font-mono text-center text-lg tracking-widest"
+            placeholder="••••••••••" autoFocus />
+          {error && <p className="text-red-400 text-sm text-center font-mono">{error}</p>}
+          <button type="submit" className="w-full px-6 py-3 bg-cyber-neon text-cyber-bg rounded-xl font-bold tracking-wider hover:bg-cyber-neon/80 transition-all">🚀 LOGIN</button>
+        </form>
+        <p className="text-gray-600 text-xs text-center mt-6 font-mono">Default: rasya2026</p>
+      </div>
+    </div>
+  );
+} 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\components\admin\AdminToggle.jsx 
+============================== 
+import { useAdmin } from '../../contexts/AdminContext';
+
+export default function AdminToggle() {
+  const { isAdmin, logout } = useAdmin();
+
+  if (!isAdmin) return null;
+
+  return (
+    <div className="fixed bottom-24 right-8 z-50 flex flex-col gap-3">
+      {/* Admin Indicator */}
+      <div className="bg-cyber-neon/20 border border-cyber-neon/50 text-cyber-neon text-xs font-mono px-3 py-2 rounded-full backdrop-blur-md">
+        ADMIN MODE
+      </div>
+      
+      {/* Edit button - goes to dashboard */}
+      <a
+        href="/admin"
+        className="w-12 h-12 bg-cyber-neon text-cyber-bg rounded-full flex items-center justify-center shadow-lg hover:bg-cyber-neon/80 transition-all hover:scale-110 font-bold"
+        title="Admin Dashboard"
+      >
+        ✎
+      </a>
+      
+      {/* Logout button */}
+      <button
+        onClick={logout}
+        className="w-10 h-10 bg-red-500/20 border border-red-500/50 text-red-400 rounded-full flex items-center justify-center hover:bg-red-500/30 transition-all hover:scale-110 text-sm"
+        title="Logout Admin"
+      >
+        ✕
+      </button>
+    </div>
+  );
+} 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\components\admin\editors\AboutEditor.jsx 
+============================== 
+import { useState } from 'react';
+import { useAdmin } from '../../../contexts/AdminContext';
+
+export default function AboutEditor() {
+  const { about, setAbout } = useAdmin();
+  const [saved, setSaved] = useState(false);
+
+  const update = (key, value) => setAbout(prev => ({ ...prev, [key]: value }));
+  const save = () => { setSaved(true); setTimeout(() => setSaved(false), 1500); };
+
+  return (
+    <div className="max-w-3xl">
+      <div className="flex justify-between items-center mb-8">
+        <h2 className="text-2xl font-bold">Edit <span className="text-cyber-neon">About</span></h2>
+        <button onClick={save} className={`px-6 py-2 rounded-xl font-bold text-sm ${saved ? 'bg-green-500 text-white' : 'bg-cyber-neon text-black'}`}>
+          {saved ? '✓ Saved!' : 'Save'}
+        </button>
+      </div>
+      <div className="glass-panel p-8 rounded-2xl space-y-4">
+        {Object.entries(about).map(([key, val]) => (
+          <div key={key}>
+            <label className="text-gray-400 text-xs font-mono uppercase mb-1 block">{key}</label>
+            {val.length > 60 ? (
+              <textarea value={val} onChange={e => update(key, e.target.value)}
+                className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-2 text-white font-mono text-sm focus:border-cyber-neon outline-none min-h-[80px] resize-y" />
+            ) : (
+              <input value={val} onChange={e => update(key, e.target.value)}
+                className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-2 text-white font-mono text-sm focus:border-cyber-neon outline-none" />
+            )}
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+} 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\components\admin\editors\FooterEditor.jsx 
+============================== 
+import { useState } from 'react';
+import { useAdmin } from '../../../contexts/AdminContext';
+
+export default function FooterEditor() {
+  const { footer, setFooter } = useAdmin();
+  const [saved, setSaved] = useState(false);
+
+  const update = (key, value) => setFooter(prev => ({ ...prev, [key]: value }));
+  const save = () => { setSaved(true); setTimeout(() => setSaved(false), 1500); };
+
+  return (
+    <div className="max-w-3xl">
+      <div className="flex justify-between items-center mb-8">
+        <h2 className="text-2xl font-bold">Edit <span className="text-cyber-neon">Footer</span></h2>
+        <button onClick={save} className={`px-6 py-2 rounded-xl font-bold text-sm ${saved ? 'bg-green-500 text-white' : 'bg-cyber-neon text-black'}`}>
+          {saved ? '✓ Saved!' : 'Save'}
+        </button>
+      </div>
+      <div className="glass-panel p-8 rounded-2xl space-y-4">
+        {Object.entries(footer).map(([key, val]) => (
+          <div key={key}>
+            <label className="text-gray-400 text-xs font-mono uppercase mb-1 block">{key}</label>
+            <input value={val} onChange={e => update(key, e.target.value)}
+              className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-2 text-white font-mono text-sm focus:border-cyber-neon outline-none" />
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+} 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\components\admin\editors\HeroEditor.jsx 
+============================== 
+import { useState } from 'react';
+import { useAdmin } from '../../../contexts/AdminContext';
+
+export default function HeroEditor() {
+  const { hero, setHero } = useAdmin();
+  const [saved, setSaved] = useState(false);
+
+  const update = (key, value) => {
+    setHero(prev => ({ ...prev, [key]: value }));
+  };
+
+  const save = () => {
+    setSaved(true);
+    setTimeout(() => setSaved(false), 1500);
+  };
+
+  return (
+    <div className="max-w-3xl">
+      <div className="flex justify-between items-center mb-8">
+        <h2 className="text-2xl font-bold">Edit <span className="text-cyber-neon">Hero</span></h2>
+        <button onClick={save} className={`px-6 py-2 rounded-xl font-bold text-sm ${saved ? 'bg-green-500 text-white' : 'bg-cyber-neon text-black'}`}>
+          {saved ? '✓ Saved!' : 'Save'}
+        </button>
+      </div>
+      <div className="glass-panel p-8 rounded-2xl space-y-4">
+        {Object.entries(hero).map(([key, val]) => (
+          <div key={key}>
+            <label className="text-gray-400 text-xs font-mono uppercase mb-1 block">{key}</label>
+            {key === 'heroMode' ? (
+              // Select dropdown untuk heroMode
+              <select 
+                value={val || '3d'} 
+                onChange={e => update(key, e.target.value)}
+                className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-2 text-white font-mono text-sm focus:border-cyber-neon outline-none"
+              >
+                <option value="3d">3D Model (GLB)</option>
+                <option value="2d">2D Image (PNG)</option>
+              </select>
+            ) : key === 'description' || key === 'highlight3' ? (
+              <textarea value={val} onChange={e => update(key, e.target.value)}
+                className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-2 text-white font-mono text-sm focus:border-cyber-neon outline-none min-h-[80px] resize-y" />
+            ) : (
+              <input value={val} onChange={e => update(key, e.target.value)}
+                className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-2 text-white font-mono text-sm focus:border-cyber-neon outline-none" />
+            )}
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+} 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\components\admin\editors\ProjectsEditor.jsx 
+============================== 
+import { useState } from 'react';
+import { useAdmin } from '../../../contexts/AdminContext';
+
+export default function ProjectsEditor() {
+  const { projects, setProjects, texts, setTexts } = useAdmin();
+  const [saved, setSaved] = useState(false);
+
+  const save = () => { setSaved(true); setTimeout(() => setSaved(false), 1500); };
+
+  const add = () => {
+    setProjects([...projects, { 
+      title: "New Project", 
+      tech: "Tech", 
+      desc: "Description", 
+      type: "Type", 
+      gradient: "from-cyber-neon to-blue-500",
+      codeLink: "https://github.com/Rasyairgiawan",
+      demoLink: ""
+    }]);
+  };
+
+  const del = (i) => setProjects(projects.filter((_, idx) => idx !== i));
+
+  const update = (i, field, value) => {
+    const updated = [...projects];
+    updated[i] = { ...updated[i], [field]: value };
+    setProjects(updated);
+  };
+
+  return (
+    <div className="max-w-3xl">
+      <div className="flex justify-between items-center mb-8">
+        <h2 className="text-2xl font-bold">Edit <span className="text-cyber-neon">Projects</span></h2>
+        <button onClick={save} className={`px-6 py-2 rounded-xl font-bold text-sm ${saved ? 'bg-green-500 text-white' : 'bg-cyber-neon text-black'}`}>
+          {saved ? '✓ Saved!' : 'Save'}
+        </button>
+      </div>
+
+      {/* Section Texts */}
+      <div className="glass-panel p-6 rounded-2xl mb-6 space-y-3">
+        <h3 className="text-gray-400 font-mono text-xs uppercase mb-2">📝 Section Text</h3>
+        {Object.entries(texts).filter(([k]) => k.startsWith('projects')).map(([key, val]) => (
+          <div key={key}>
+            <label className="text-gray-500 text-xs font-mono">{key}</label>
+            <input value={val} onChange={e => setTexts(prev => ({ ...prev, [key]: e.target.value }))}
+              className="w-full bg-white/5 border border-white/10 rounded-lg px-3 py-2 text-white font-mono text-sm" />
+          </div>
+        ))}
+      </div>
+
+      {/* Project Cards */}
+      <h3 className="text-gray-400 font-mono text-xs uppercase mb-4">📁 Project Items</h3>
+      {projects.map((p, i) => (
+        <div key={i} className="glass-panel p-6 rounded-2xl mb-4 space-y-3">
+          <div className="flex justify-between items-center">
+            <span className="text-cyber-neon font-mono text-xs">Project #{i + 1}</span>
+            <button onClick={() => del(i)} className="text-red-400 hover:text-red-300 text-sm font-mono">🗑 Delete</button>
+          </div>
+          
+          <div>
+            <label className="text-gray-500 text-xs font-mono">Title</label>
+            <input value={p.title} onChange={e => update(i, 'title', e.target.value)} placeholder="Project Title"
+              className="w-full bg-white/5 border border-white/10 rounded-lg px-3 py-2 text-white font-mono text-sm" />
+          </div>
+          
+          <div>
+            <label className="text-gray-500 text-xs font-mono">Tech Stack (comma separated)</label>
+            <input value={p.tech} onChange={e => update(i, 'tech', e.target.value)} placeholder="Flutter, Firebase, REST API"
+              className="w-full bg-white/5 border border-white/10 rounded-lg px-3 py-2 text-white font-mono text-sm" />
+          </div>
+          
+          <div>
+            <label className="text-gray-500 text-xs font-mono">Description</label>
+            <textarea value={p.desc} onChange={e => update(i, 'desc', e.target.value)} placeholder="Project description..."
+              className="w-full bg-white/5 border border-white/10 rounded-lg px-3 py-2 text-white font-mono text-sm min-h-[60px] resize-y" />
+          </div>
+          
+          <div className="grid grid-cols-2 gap-3">
+            <div>
+              <label className="text-gray-500 text-xs font-mono">Type</label>
+              <input value={p.type} onChange={e => update(i, 'type', e.target.value)} placeholder="Mobile App"
+                className="w-full bg-white/5 border border-white/10 rounded-lg px-3 py-2 text-white font-mono text-sm" />
+            </div>
+            <div>
+              <label className="text-gray-500 text-xs font-mono">Gradient Class</label>
+              <input value={p.gradient} onChange={e => update(i, 'gradient', e.target.value)} placeholder="from-cyber-neon to-blue-500"
+                className="w-full bg-white/5 border border-white/10 rounded-lg px-3 py-2 text-white font-mono text-xs" />
+            </div>
+          </div>
+          
+          {/* LINK FIELDS - BARU */}
+          <div className="grid grid-cols-2 gap-3 pt-2 border-t border-white/5">
+            <div>
+              <label className="text-gray-500 text-xs font-mono">🔗 Code Link (GitHub)</label>
+              <input value={p.codeLink || ''} onChange={e => update(i, 'codeLink', e.target.value)} placeholder="https://github.com/..."
+                className="w-full bg-white/5 border border-white/10 rounded-lg px-3 py-2 text-white font-mono text-xs" />
+            </div>
+            <div>
+              <label className="text-gray-500 text-xs font-mono">🌐 Live Demo Link</label>
+              <input value={p.demoLink || ''} onChange={e => update(i, 'demoLink', e.target.value)} placeholder="https://..."
+                className="w-full bg-white/5 border border-white/10 rounded-lg px-3 py-2 text-white font-mono text-xs" />
+            </div>
+          </div>
+        </div>
+      ))}
+      
+      <button onClick={add} className="w-full py-3 border-2 border-dashed border-white/10 rounded-xl text-gray-400 font-mono text-sm hover:border-cyber-neon/50 hover:text-cyber-neon transition-all">
+        + Add Project
+      </button>
+    </div>
+  );
+} 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\components\admin\editors\SkillsEditor.jsx 
+============================== 
+import { useState } from 'react';
+import { useAdmin } from '../../../contexts/AdminContext';
+
+export default function SkillsEditor() {
+  const { skills, setSkills, texts, setTexts } = useAdmin();
+  const [saved, setSaved] = useState(false);
+
+  const save = () => { setSaved(true); setTimeout(() => setSaved(false), 1500); };
+
+  const addCategory = () => {
+    setSkills([...skills, { title: "New Category", icon: "⚡", skills: ["New Skill"] }]);
+  };
+
+  const deleteCategory = (index) => {
+    setSkills(skills.filter((_, i) => i !== index));
+  };
+
+  const updateCategory = (index, field, value) => {
+    const updated = [...skills];
+    updated[index] = { ...updated[index], [field]: value };
+    setSkills(updated);
+  };
+
+  const addSkill = (catIndex) => {
+    const updated = [...skills];
+    updated[catIndex].skills.push("New Skill");
+    setSkills(updated);
+  };
+
+  const deleteSkill = (catIndex, skillIndex) => {
+    const updated = [...skills];
+    updated[catIndex].skills = updated[catIndex].skills.filter((_, i) => i !== skillIndex);
+    setSkills(updated);
+  };
+
+  const updateSkill = (catIndex, skillIndex, value) => {
+    const updated = [...skills];
+    updated[catIndex].skills[skillIndex] = value;
+    setSkills(updated);
+  };
+
+  return (
+    <div className="max-w-3xl">
+      <div className="flex justify-between items-center mb-8">
+        <h2 className="text-2xl font-bold">Edit <span className="text-cyber-neon">Skills</span></h2>
+        <button onClick={save} className={`px-6 py-2 rounded-xl font-bold text-sm ${saved ? 'bg-green-500 text-white' : 'bg-cyber-neon text-black'}`}>
+          {saved ? '✓ Saved!' : 'Save'}
+        </button>
+      </div>
+
+      {/* Text fields */}
+      <div className="glass-panel p-6 rounded-2xl mb-6 space-y-3">
+        <h3 className="text-gray-400 font-mono text-xs uppercase mb-2">Section Text</h3>
+        {Object.entries(texts).filter(([k]) => k.startsWith('skills')).map(([key, val]) => (
+          <div key={key}>
+            <label className="text-gray-500 text-xs font-mono">{key}</label>
+            <input value={val} onChange={e => setTexts(prev => ({ ...prev, [key]: e.target.value }))}
+              className="w-full bg-white/5 border border-white/10 rounded-lg px-3 py-2 text-white font-mono text-sm" />
+          </div>
+        ))}
+      </div>
+
+      {/* Skills Categories */}
+      {skills.map((cat, i) => (
+        <div key={i} className="glass-panel p-6 rounded-2xl mb-4">
+          <div className="flex gap-3 mb-3">
+            <input value={cat.icon} onChange={e => updateCategory(i, 'icon', e.target.value)}
+              className="w-16 bg-white/5 border border-white/10 rounded-lg px-2 py-2 text-white text-center text-xl" />
+            <input value={cat.title} onChange={e => updateCategory(i, 'title', e.target.value)}
+              className="flex-1 bg-white/5 border border-white/10 rounded-lg px-3 py-2 text-white font-mono" />
+            <button onClick={() => deleteCategory(i)} className="text-red-400 hover:text-red-300 px-2">✕</button>
+          </div>
+          <div className="flex flex-wrap gap-2 mb-3">
+            {cat.skills.map((skill, j) => (
+              <div key={j} className="flex items-center gap-1">
+                <input value={skill} onChange={e => updateSkill(i, j, e.target.value)}
+                  className="w-40 bg-white/5 border border-white/10 rounded-lg px-3 py-1 text-white font-mono text-xs" />
+                <button onClick={() => deleteSkill(i, j)} className="text-red-400 text-xs">✕</button>
+              </div>
+            ))}
+          </div>
+          <button onClick={() => addSkill(i)} className="text-cyber-neon text-xs font-mono hover:underline">+ Add Skill</button>
+        </div>
+      ))}
+      <button onClick={addCategory} className="w-full py-3 border-2 border-dashed border-white/10 rounded-xl text-gray-400 font-mono text-sm hover:border-cyber-neon/50 hover:text-cyber-neon transition-all">
+        + Add Category
+      </button>
+    </div>
+  );
+} 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\components\admin\editors\TimelineEditor.jsx 
+============================== 
+import { useState } from 'react';
+import { useAdmin } from '../../../contexts/AdminContext';
+
+export default function TimelineEditor() {
+  const { milestones, setMilestones, certifications, setCertifications, texts, setTexts } = useAdmin();
+  const [saved, setSaved] = useState(false);
+
+  const save = () => { setSaved(true); setTimeout(() => setSaved(false), 1500); };
+
+  const addMilestone = () => {
+    setMilestones([...milestones, { year: "2026", title: "New Milestone", desc: "Description", icon: "🎯", color: "from-cyber-neon to-blue-500" }]);
+  };
+
+  const delMilestone = (i) => setMilestones(milestones.filter((_, idx) => idx !== i));
+  const updateMilestone = (i, field, value) => {
+    const updated = [...milestones];
+    updated[i] = { ...updated[i], [field]: value };
+    setMilestones(updated);
+  };
+
+  const addCert = () => setCertifications([...certifications, { title: "New Certification", valid: "" }]);
+  const delCert = (i) => setCertifications(certifications.filter((_, idx) => idx !== i));
+  const updateCert = (i, field, value) => {
+    const updated = [...certifications];
+    updated[i] = { ...updated[i], [field]: value };
+    setCertifications(updated);
+  };
+
+  return (
+    <div className="max-w-3xl">
+      <div className="flex justify-between items-center mb-8">
+        <h2 className="text-2xl font-bold">Edit <span className="text-cyber-neon">Timeline</span></h2>
+        <button onClick={save} className={`px-6 py-2 rounded-xl font-bold text-sm ${saved ? 'bg-green-500 text-white' : 'bg-cyber-neon text-black'}`}>
+          {saved ? '✓ Saved!' : 'Save'}
+        </button>
+      </div>
+
+      {/* Texts */}
+      <div className="glass-panel p-6 rounded-2xl mb-6 space-y-3">
+        <h3 className="text-gray-400 font-mono text-xs uppercase mb-2">Section Text</h3>
+        {Object.entries(texts).filter(([k]) => k.startsWith('timeline')).map(([key, val]) => (
+          <div key={key}><label className="text-gray-500 text-xs font-mono">{key}</label>
+            <input value={val} onChange={e => setTexts(prev => ({ ...prev, [key]: e.target.value }))}
+              className="w-full bg-white/5 border border-white/10 rounded-lg px-3 py-2 text-white font-mono text-sm" />
+          </div>
+        ))}
+      </div>
+
+      {/* Milestones */}
+      <h3 className="text-gray-400 font-mono text-xs uppercase mb-4">Milestones</h3>
+      {milestones.map((m, i) => (
+        <div key={i} className="glass-panel p-6 rounded-2xl mb-4 space-y-3">
+          <div className="flex justify-between">
+            <span className="text-cyber-neon font-mono text-xs">#{i + 1}</span>
+            <button onClick={() => delMilestone(i)} className="text-red-400 text-sm">Delete</button>
+          </div>
+          <div className="flex gap-3">
+            <input value={m.year} onChange={e => updateMilestone(i, 'year', e.target.value)}
+              className="w-24 bg-white/5 border border-white/10 rounded-lg px-3 py-2 text-white font-mono text-sm" />
+            <input value={m.icon} onChange={e => updateMilestone(i, 'icon', e.target.value)}
+              className="w-16 bg-white/5 border border-white/10 rounded-lg px-3 py-2 text-white text-center" />
+            <input value={m.title} onChange={e => updateMilestone(i, 'title', e.target.value)}
+              className="flex-1 bg-white/5 border border-white/10 rounded-lg px-3 py-2 text-white font-mono text-sm" />
+          </div>
+          <input value={m.desc} onChange={e => updateMilestone(i, 'desc', e.target.value)}
+            className="w-full bg-white/5 border border-white/10 rounded-lg px-3 py-2 text-white font-mono text-sm" />
+          <input value={m.color} onChange={e => updateMilestone(i, 'color', e.target.value)}
+            className="w-full bg-white/5 border border-white/10 rounded-lg px-3 py-2 text-white font-mono text-xs text-gray-400" />
+        </div>
+      ))}
+      <button onClick={addMilestone} className="w-full py-3 border-2 border-dashed border-white/10 rounded-xl text-gray-400 font-mono text-sm hover:border-cyber-neon/50 hover:text-cyber-neon transition-all mb-8">
+        + Add Milestone
+      </button>
+
+      {/* Certifications */}
+      <h3 className="text-gray-400 font-mono text-xs uppercase mb-4">Certifications</h3>
+      {certifications.map((c, i) => (
+        <div key={i} className="glass-panel p-4 rounded-2xl mb-3 flex gap-3 items-center">
+          <input value={c.title} onChange={e => updateCert(i, 'title', e.target.value)}
+            className="flex-1 bg-white/5 border border-white/10 rounded-lg px-3 py-2 text-white font-mono text-sm" />
+          <input value={c.valid} onChange={e => updateCert(i, 'valid', e.target.value)}
+            className="w-40 bg-white/5 border border-white/10 rounded-lg px-3 py-2 text-white font-mono text-xs" />
+          <button onClick={() => delCert(i)} className="text-red-400">✕</button>
+        </div>
+      ))}
+      <button onClick={addCert} className="w-full py-3 border-2 border-dashed border-white/10 rounded-xl text-gray-400 font-mono text-sm hover:border-cyber-neon/50 hover:text-cyber-neon transition-all">
+        + Add Certification
+      </button>
+    </div>
+  );
+} 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\components\sections\About.jsx 
+============================== 
+import { motion } from 'framer-motion';
+import { useAdmin } from '../../contexts/AdminContext';
+
+export default function About() {
+  const { about, theme } = useAdmin();
+  const isLight = theme === 'light';
+
+  const stats = [
+    { value: about.stat1Value, label: about.stat1Label },
+    { value: about.stat2Value, label: about.stat2Label },
+    { value: about.stat3Value, label: about.stat3Label },
+    { value: about.stat4Value, label: about.stat4Label }
+  ];
+
+  return (
+    <section id="about" className="py-24 px-6 flex justify-center">
+      <motion.div 
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.8 }}
+        className="max-w-4xl glass-panel p-10 rounded-[2.5rem] relative overflow-hidden group"
+      >
+        <div className={`absolute top-0 right-0 w-32 h-32 blur-[50px] group-hover:opacity-80 transition-all duration-700 ${
+          isLight ? 'bg-sky-200/30' : 'bg-cyber-neon/10'
+        }`}></div>
+        <div className={`absolute bottom-0 left-0 w-32 h-32 blur-[50px] group-hover:opacity-80 transition-all duration-700 ${
+          isLight ? 'bg-indigo-200/30' : 'bg-blue-500/10'
+        }`}></div>
+        <div className={`absolute top-6 left-6 w-8 h-8 border-t-2 border-l-2 ${
+          isLight ? 'border-sky-300' : 'border-cyber-neon/40'
+        }`}></div>
+        <div className={`absolute bottom-6 right-6 w-8 h-8 border-b-2 border-r-2 ${
+          isLight ? 'border-sky-300' : 'border-cyber-neon/40'
+        }`}></div>
+
+        <h2 className={`text-3xl font-bold mb-6 neon-text ${isLight ? 'text-slate-800' : 'text-white'}`}>
+          {about.title.split(' ')[0]} <span className={isLight ? 'text-sky-500' : 'text-cyber-neon'}>{about.title.split(' ')[1]}</span>
+        </h2>
+        <p className={`leading-relaxed text-lg mb-8 ${isLight ? 'text-slate-600' : 'text-gray-400'}`}>
+          {about.description}
+        </p>
+
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-8">
+          {stats.map((stat, i) => (
+            <motion.div key={i} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} transition={{ delay: i * 0.15 }}
+              whileHover={{ scale: 1.05 }} className={`text-center p-4 rounded-2xl border transition-all ${
+                isLight ? 'bg-white/40 border-slate-200 hover:border-sky-300' : 'bg-white/[0.02] border-white/5 hover:border-cyber-neon/30'
+              }`}>
+              <div className={`text-3xl font-bold neon-text ${isLight ? 'text-sky-500' : 'text-cyber-neon'}`}>{stat.value}</div>
+              <div className={`text-xs font-mono uppercase tracking-wider mt-2 ${isLight ? 'text-slate-400' : 'text-gray-500'}`}>{stat.label}</div>
+            </motion.div>
+          ))}
+        </div>
+
+        <div className={`grid grid-cols-1 md:grid-cols-3 gap-8 text-sm pt-8 border-t ${isLight ? 'border-slate-200' : 'border-white/5'}`}>
+          <motion.div whileHover={{ y: -5 }} className="transition-transform">
+            <h4 className={`font-mono uppercase tracking-widest mb-3 text-xs ${isLight ? 'text-sky-500' : 'text-cyber-neon'}`}>🎓 Education</h4>
+            <p className={`font-semibold ${isLight ? 'text-slate-700' : 'text-gray-300'}`}>{about.educationTitle}</p>
+            <p className={isLight ? 'text-slate-500' : 'text-gray-500'}>{about.educationDesc}</p>
+            <p className={`font-mono text-xs mt-2 ${isLight ? 'text-sky-500' : 'text-cyber-neon'}`}>{about.educationGpa}</p>
+          </motion.div>
+          <motion.div whileHover={{ y: -5 }} className="transition-transform">
+            <h4 className={`font-mono uppercase tracking-widest mb-3 text-xs ${isLight ? 'text-sky-500' : 'text-cyber-neon'}`}>💼 Experience</h4>
+            <p className={`font-semibold ${isLight ? 'text-slate-700' : 'text-gray-300'}`}>{about.experienceTitle}</p>
+            <p className={isLight ? 'text-slate-500' : 'text-gray-500'}>{about.experienceDesc}</p>
+            <p className={`text-xs mt-1 ${isLight ? 'text-slate-400' : 'text-gray-500'}`}>{about.experienceExtra}</p>
+          </motion.div>
+          <motion.div whileHover={{ y: -5 }} className="transition-transform">
+            <h4 className={`font-mono uppercase tracking-widest mb-3 text-xs ${isLight ? 'text-sky-500' : 'text-cyber-neon'}`}>🏆 Achievement</h4>
+            <p className={isLight ? 'text-slate-500' : 'text-gray-500'}>{about.achievement1}</p>
+            <p className={`text-xs mt-1 ${isLight ? 'text-slate-400' : 'text-gray-500'}`}>{about.achievement2}</p>
+            <p className={`text-xs ${isLight ? 'text-slate-400' : 'text-gray-500'}`}>{about.achievement3}</p>
+          </motion.div>
+        </div>
+      </motion.div>
+    </section>
+  );
+} 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\components\sections\Contact.jsx 
+============================== 
+ 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\components\sections\Hero.jsx 
+============================== 
+import { motion, useMotionValue, useTransform } from "framer-motion";
+import { useAdmin } from '../../contexts/AdminContext';
+import { Suspense, useRef, useState } from 'react';
+import { Canvas, useFrame } from '@react-three/fiber';
+import { useGLTF } from '@react-three/drei';
+
+function Model3D() {
+  const meshRef = useRef();
+  const { scene } = useGLTF('/rasya.glb');
+  useFrame((state) => {
+    const time = state.clock.elapsedTime;
+    if (meshRef.current) meshRef.current.rotation.y = time * 0.3;
+  });
+  return <primitive ref={meshRef} object={scene} scale={1.5} position={[0, -0.3, 0]} />;
+}
+
+export default function Hero() {
+  const { hero, setHero, theme } = useAdmin();
+  const isLight = theme === 'light';
+  const [is3D, setIs3D] = useState(() => hero.heroMode === "3d" || !hero.heroMode);
+  
+  const x = useMotionValue(0);
+  const y = useMotionValue(0);
+  const rotateX = useTransform(y, [-100, 100], [20, -20]);
+  const rotateY = useTransform(x, [-100, 100], [-20, 20]);
+
+  function handleMouse(event) {
+    const rect = event.currentTarget.getBoundingClientRect();
+    x.set(event.clientX - rect.left - rect.width / 2);
+    y.set(event.clientY - rect.top - rect.height / 2);
+  }
+
+  const toggleMode = () => {
+    const newMode = is3D ? "2d" : "3d";
+    setIs3D(!is3D);
+    setHero(prev => ({ ...prev, heroMode: newMode }));
+  };
+
+  return (
+    <section id="hero" className="relative min-h-screen flex items-center justify-center pt-20 px-6 overflow-hidden">
+      <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-16 w-full z-10">
+        
+        <motion.div initial={{ opacity: 0, x: -50 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 1 }}
+          className="flex-1 flex flex-col items-center lg:items-start text-center lg:text-left">
+          
+          <p className={`font-mono mb-4 tracking-widest uppercase text-sm border px-4 py-2 rounded-full inline-block ${
+            isLight ? 'text-sky-500 border-sky-200 bg-sky-50/50' : 'text-cyber-neon border-cyber-neon/30'
+          }`}>{hero.greeting}</p>
+
+          <h1 className={`text-5xl md:text-6xl lg:text-7xl font-bold mb-4 leading-tight ${isLight ? 'text-slate-800' : 'text-white'}`}>
+            {hero.name}<br/>
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyber-neon to-blue-500 drop-shadow-[0_0_15px_rgba(6,182,212,0.5)] glitch-text" data-text={hero.lastName}>{hero.lastName}</span>
+          </h1>
+
+          <h2 className={`text-xl md:text-2xl mb-6 font-light tracking-wide ${isLight ? 'text-slate-500' : 'text-gray-300'}`}>{hero.title}</h2>
+          <p className={`mb-10 max-w-lg leading-relaxed text-lg ${isLight ? 'text-slate-600' : 'text-gray-400'}`}>{hero.description}</p>
+
+          <div className="flex flex-wrap justify-center lg:justify-start gap-5">
+            <a href="#projects" className={`px-8 py-3.5 border rounded-lg hover:text-white transition-all duration-300 font-bold tracking-wider shadow-[0_0_15px_rgba(6,182,212,0.3)] hover:shadow-[0_0_25px_rgba(6,182,212,0.6)] ${
+              isLight ? 'border-sky-500 text-sky-500 hover:bg-sky-500' : 'border-cyber-neon text-cyber-neon hover:bg-cyber-neon hover:text-cyber-bg'
+            }`}>{hero.button1}</a>
+            <a href={hero.cvLink} download className={`px-8 py-3.5 backdrop-blur-md border rounded-lg transition-all duration-300 font-bold tracking-wider inline-block text-center ${
+              isLight ? 'bg-white/60 border-slate-200 text-slate-700 hover:bg-white/80' : 'bg-white/5 border-white/10 text-white hover:bg-white/10'
+            }`}>{hero.button2}</a>
+          </div>
+        </motion.div>
+
+        <motion.div className="flex-1 flex flex-col items-center justify-center w-full gap-4"
+          initial={{ opacity: 0, scale: 0.8 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 1, delay: 0.2 }}>
+          <motion.div onMouseMove={handleMouse} onMouseLeave={() => { x.set(0); y.set(0); }}
+            style={{ rotateX, rotateY, transformStyle: "preserve-3d" }}
+            className="relative w-80 h-[400px] md:w-96 md:h-[450px] flex flex-col items-center justify-center group">
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-cyber-neon/10 rounded-full blur-[80px] group-hover:bg-cyber-neon/20 group-hover:w-72 group-hover:h-72 transition-all duration-700 z-0"></div>
+
+            {is3D && (
+              <div className="relative z-10 w-full h-full" style={{ transform: "translateZ(80px)" }}>
+                <Canvas camera={{ position: [0, 0, 3], fov: 45 }} gl={{ alpha: true }} style={{ background: 'transparent' }}>
+                  <ambientLight intensity={1.5} />
+                  <directionalLight position={[5, 5, 5]} intensity={2} />
+                  <directionalLight position={[-5, -5, -5]} intensity={1} color="#06b6d4" />
+                  <pointLight position={[0, 2, 3]} intensity={2} color="#06b6d4" />
+                  <Suspense fallback={null}><Model3D /></Suspense>
+                </Canvas>
+              </div>
+            )}
+
+            {!is3D && (
+              <div className="relative z-10 flex items-end justify-center w-full h-full" style={{ transform: "translateZ(80px)" }}>
+                <img src="/profile.png" alt={hero.name} className="w-full h-[90%] object-contain drop-shadow-[0_0_30px_rgba(6,182,212,0.5)] group-hover:scale-105 group-hover:drop-shadow-[0_0_50px_rgba(6,182,212,0.7)] transition-all duration-700" />
+              </div>
+            )}
+            
+            <div className="absolute bottom-2 left-1/2 -translate-x-1/2 z-20 pointer-events-none" style={{ transform: "translateZ(110px)" }}>
+              <div className={`inline-block px-6 py-2 backdrop-blur-md border rounded-full shadow-[0_0_15px_rgba(6,182,212,0.4)] group-hover:shadow-[0_0_25px_rgba(6,182,212,0.6)] transition-all duration-500 ${
+                isLight ? 'bg-white/60 border-sky-200' : 'bg-cyber-bg/60 border-cyber-neon/50'
+              }`}>
+                <span className={`text-sm font-bold tracking-widest uppercase ${isLight ? 'text-sky-500' : 'text-cyber-neon'}`}>@rasyairgiawan</span>
+              </div>
+            </div>
+          </motion.div>
+
+          <motion.button onClick={toggleMode} whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}
+            className={`relative z-30 px-5 py-2 backdrop-blur-md border rounded-full text-xs font-mono transition-all duration-300 flex items-center gap-2 ${
+              isLight ? 'bg-white/60 border-slate-200 text-slate-400 hover:text-sky-500 hover:border-sky-300' : 'bg-white/5 border-white/10 text-gray-400 hover:text-cyber-neon hover:border-cyber-neon/50'
+            }`} style={{ transform: "translateZ(120px)" }}>
+            <span className={`transition-all duration-300 ${is3D ? (isLight ? 'text-sky-500' : 'text-cyber-neon') : (isLight ? 'text-slate-300' : 'text-gray-600')}`}>3D</span>
+            <span className={isLight ? 'text-slate-300' : 'text-gray-600'}>/</span>
+            <span className={`transition-all duration-300 ${!is3D ? (isLight ? 'text-sky-500' : 'text-cyber-neon') : (isLight ? 'text-slate-300' : 'text-gray-600')}`}>2D</span>
+          </motion.button>
+        </motion.div>
+
+      </div>
+
+      <motion.div animate={{ y: [0, 15, 0] }} transition={{ repeat: Infinity, duration: 2 }}
+        className={`absolute bottom-8 left-1/2 -translate-x-1/2 text-2xl font-bold opacity-50 flex flex-col items-center gap-2 ${isLight ? 'text-slate-400' : 'text-gray-400'}`}>
+        <span className="text-xs font-mono tracking-widest">SCROLL</span>
+        <span>↓</span>
+      </motion.div>
+    </section>
+  );
+} 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\components\sections\Projects.jsx 
+============================== 
+import { motion } from 'framer-motion';
+import { useState } from 'react';
+import { useAdmin } from '../../contexts/AdminContext';
+
+export default function Projects() {
+  const { projects, texts, theme } = useAdmin();
+  const isLight = theme === 'light';
+  const [hoveredIndex, setHoveredIndex] = useState(null);
+
+  return (
+    <section className="py-24 px-6 max-w-7xl mx-auto" id="projects">
+      <div className="text-center mb-16">
+        <motion.p initial={{ opacity: 0 }} whileInView={{ opacity: 1 }}
+          className={`font-mono text-sm tracking-widest mb-4 ${isLight ? 'text-sky-500' : 'text-cyber-neon'}`}>
+          {texts.projectsSubtitle}
+        </motion.p>
+        <motion.h2 initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} className={`text-4xl font-bold neon-text ${isLight ? 'text-slate-800' : 'text-white'}`}>
+          {texts.projectsTitle} <span className={isLight ? 'text-sky-500' : 'text-cyber-neon'}>{texts.projectsProjectWord}</span>
+        </motion.h2>
+      </div>
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {projects.map((project, i) => (
+          <motion.div 
+            key={i} initial={{ opacity: 0, y: 50 }} whileInView={{ opacity: 1, y: 0 }} transition={{ delay: i * 0.1 }}
+            whileHover={{ y: -10 }} onMouseEnter={() => setHoveredIndex(i)} onMouseLeave={() => setHoveredIndex(null)}
+            className={`glass-panel p-8 rounded-2xl group relative overflow-hidden flex flex-col justify-between cursor-pointer transition-all duration-500 ${
+              hoveredIndex !== null && hoveredIndex !== i ? 'opacity-60 scale-[0.98]' : ''
+            }`}>
+            <div className={`absolute top-0 left-0 right-0 h-1 bg-gradient-to-r ${project.gradient} opacity-0 group-hover:opacity-100 transition-opacity duration-500`}></div>
+            <div className="relative z-10">
+              <div className="flex items-center gap-2 mb-3">
+                <span className={`w-2 h-2 rounded-full bg-gradient-to-r ${project.gradient}`}></span>
+                <span className={`font-mono text-xs uppercase tracking-widest ${isLight ? 'text-sky-500' : 'text-cyber-neon'}`}>{project.type}</span>
+              </div>
+              <h3 className={`text-xl font-bold mb-3 mt-2 transition-colors duration-300 ${
+                isLight ? 'text-slate-800 group-hover:text-sky-500' : 'text-white group-hover:text-cyber-neon'
+              }`}>{project.title}</h3>
+              <p className={`mb-6 text-sm leading-relaxed ${isLight ? 'text-slate-500 group-hover:text-slate-600' : 'text-gray-400'}`}>{project.desc}</p>
+            </div>
+            <div className="relative z-10">
+              <div className="flex flex-wrap gap-2 mb-6">
+                {project.tech.split(',').map(t => (
+                  <span key={t.trim()} className={`text-xs font-mono px-3 py-1 rounded-full border transition-all ${
+                    isLight 
+                      ? 'bg-sky-50 text-sky-600 border-sky-200 group-hover:border-sky-400' 
+                      : 'bg-cyber-neon/10 text-cyber-neon border-cyber-neon/20 group-hover:border-cyber-neon/40'
+                  }`}>{t.trim()}</span>
+                ))}
+              </div>
+              <div className="flex gap-4">
+                {project.codeLink && (
+                  <a href={project.codeLink} target="_blank" rel="noopener noreferrer" 
+                    className={`flex items-center gap-2 text-sm transition-all font-bold tracking-wider ${
+                      isLight ? 'text-slate-400 hover:text-sky-500' : 'text-gray-400 hover:text-cyber-neon'
+                    }`}>→ CODE</a>
+                )}
+                {project.demoLink && (
+                  <a href={project.demoLink} target="_blank" rel="noopener noreferrer" 
+                    className={`flex items-center gap-2 text-sm transition-all font-bold tracking-wider ${
+                      isLight ? 'text-slate-400 hover:text-green-500' : 'text-gray-400 hover:text-green-400'
+                    }`}>→ LIVE DEMO</a>
+                )}
+              </div>
+            </div>
+          </motion.div>
+        ))}
+      </div>
+    </section>
+  );
+} 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\components\sections\Skills.jsx 
+============================== 
+import { motion } from 'framer-motion';
+import { useAdmin } from '../../contexts/AdminContext';
+
+export default function Skills() {
+  const { skills, texts, theme } = useAdmin();
+  const isLight = theme === 'light';
+
+  return (
+    <section id="skills" className="py-24 px-6">
+      <div className="text-center mb-16">
+        <motion.p initial={{ opacity: 0 }} whileInView={{ opacity: 1 }}
+          className={`font-mono text-sm tracking-widest mb-4 ${isLight ? 'text-sky-500' : 'text-cyber-neon'}`}>
+          {texts.skillsSubtitle}
+        </motion.p>
+        <h2 className={`text-4xl font-bold neon-text ${isLight ? 'text-slate-800' : 'text-white'}`}>
+          {texts.skillsTitle} <span className={isLight ? 'text-sky-500' : 'text-cyber-neon'}>{texts.skillsStackWord}</span>
+        </h2>
+      </div>
+      <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+        {skills.map((cat, i) => (
+          <motion.div key={i} initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} transition={{ delay: i * 0.15 }}
+            whileHover={{ y: -5 }} className="glass-panel p-8 rounded-2xl group relative overflow-hidden">
+            <div className={`absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 ${
+              isLight ? 'bg-gradient-to-r from-sky-100/50 via-sky-50/30 to-sky-100/50' : 'bg-gradient-to-r from-cyber-neon/0 via-cyber-neon/5 to-cyber-neon/0'
+            }`}></div>
+            <div className="relative z-10">
+              <h4 className={`font-mono text-lg mb-6 flex items-center gap-3 ${isLight ? 'text-sky-500' : 'text-cyber-neon'}`}>
+                <span className="text-2xl">{cat.icon}</span>{cat.title}
+              </h4>
+              <div className="flex flex-wrap gap-3">
+                {cat.skills.map((skill, j) => (
+                  <motion.span key={j} whileHover={{ scale: 1.1, y: -3 }}
+                    className={`px-5 py-2.5 font-mono text-sm rounded-xl border transition-all cursor-default ${
+                      isLight 
+                        ? 'bg-sky-50/50 text-slate-700 border-sky-200 hover:border-sky-400 hover:bg-sky-100/50' 
+                        : 'bg-cyber-neon/5 text-white border-cyber-neon/20 hover:border-cyber-neon/50 hover:bg-cyber-neon/10'
+                    }`}>
+                    {skill}
+                  </motion.span>
+                ))}
+              </div>
+            </div>
+          </motion.div>
+        ))}
+      </div>
+    </section>
+  );
+} 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\components\sections\Timeline.jsx 
+============================== 
+import { motion } from 'framer-motion';
+import { useAdmin } from '../../contexts/AdminContext';
+
+export default function Timeline() {
+  const { milestones, certifications, texts, theme } = useAdmin();
+  const isLight = theme === 'light';
+
+  return (
+    <section id="journey" className="py-24 px-6">
+      <div className="text-center mb-20">
+        <motion.p initial={{ opacity: 0 }} whileInView={{ opacity: 1 }}
+          className={`font-mono text-sm tracking-widest mb-4 ${isLight ? 'text-sky-500' : 'text-cyber-neon'}`}>
+          {texts.timelineSubtitle}
+        </motion.p>
+        <h2 className={`text-4xl font-bold neon-text ${isLight ? 'text-slate-800' : 'text-white'}`}>
+          {texts.timelineTitle} <span className={isLight ? 'text-sky-500' : 'text-cyber-neon'}>{texts.timelineJourneyWord}</span>
+        </h2>
+      </div>
+      
+      <div className="max-w-5xl mx-auto relative">
+        {/* Center Line */}
+        <div className={`absolute left-1/2 -translate-x-1/2 h-full w-[1px] ${isLight ? 'bg-sky-200' : 'bg-cyber-neon/30'}`}></div>
+
+        {milestones.map((item, i) => (
+          <motion.div key={i} initial={{ opacity: 0, y: 50 }} whileInView={{ opacity: 1, y: 0 }} transition={{ delay: i * 0.2 }}
+            className={`flex items-center mb-16 ${i % 2 === 0 ? 'flex-row' : 'flex-row-reverse'}`}>
+            <motion.div whileHover={{ scale: 1.02 }} 
+              className={`w-[42%] glass-panel p-8 rounded-2xl relative overflow-hidden group border transition-all duration-500 ${
+                isLight ? 'border-slate-200 hover:border-sky-300' : 'border-white/5 hover:border-white/10'
+              }`}>
+              <div className={`absolute top-0 left-0 right-0 h-1 bg-gradient-to-r ${item.color}`}></div>
+              <div className="flex items-center gap-4 mb-3">
+                <span className="text-4xl group-hover:scale-110 transition-transform duration-300 inline-block">{item.icon}</span>
+                <div>
+                  <span className={`font-mono text-sm tracking-wider ${isLight ? 'text-sky-500' : 'text-cyber-neon'}`}>{item.year}</span>
+                  <h3 className={`text-xl font-bold ${isLight ? 'text-slate-800' : 'text-white'}`}>{item.title}</h3>
+                </div>
+              </div>
+              <p className={isLight ? 'text-slate-500' : 'text-gray-400'}>{item.desc}</p>
+            </motion.div>
+
+            <div className="w-[16%] flex justify-center">
+              <div className={`relative w-7 h-7 rounded-full bg-gradient-to-r ${item.color} shadow-[0_0_30px_rgba(6,182,212,0.4)] z-10`}>
+                <div className={`absolute inset-0 rounded-full animate-ping bg-gradient-to-r ${item.color} opacity-30`}></div>
+                <div className={`absolute inset-2 rounded-full ${isLight ? 'bg-white' : 'bg-cyber-bg'}`}></div>
+              </div>
+            </div>
+
+            <div className="w-[42%]"></div>
+          </motion.div>
+        ))}
+      </div>
+
+      <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }}
+        className="max-w-4xl mx-auto mt-24 glass-panel p-10 rounded-[2.5rem]">
+        <h3 className={`text-center text-2xl font-bold mb-10 neon-text ${isLight ? 'text-slate-800' : 'text-white'}`}>
+          Certifications & <span className={isLight ? 'text-sky-500' : 'text-cyber-neon'}>Achievements</span>
+        </h3>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+          {certifications.map((cert, i) => (
+            <motion.div key={i} initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} transition={{ delay: i * 0.1 }}
+              whileHover={{ scale: 1.02 }} className={`flex items-center gap-4 p-4 rounded-xl border transition-all ${
+                isLight ? 'bg-white/40 border-slate-200 hover:border-sky-300' : 'bg-white/[0.02] border-white/5 hover:border-cyber-neon/20'
+              }`}>
+              <span className={`text-lg group-hover:scale-110 transition-transform ${isLight ? 'text-sky-500' : 'text-cyber-neon'}`}>✦</span>
+              <div>
+                <span className={`font-mono text-sm block ${isLight ? 'text-slate-700' : 'text-gray-300'}`}>{cert.title}</span>
+                {cert.valid && <span className={`text-xs font-mono ${isLight ? 'text-slate-400' : 'text-gray-600'}`}>{cert.valid}</span>}
+              </div>
+            </motion.div>
+          ))}
+        </div>
+      </motion.div>
+    </section>
+  );
+} 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\components\ui\CyberGrid.jsx 
+============================== 
+import { useAdmin } from '../../contexts/AdminContext';
+
+export default function CyberGrid() {
+  const { theme } = useAdmin();
+  const isLight = theme === 'light';
+
+  return (
+    <>
+      {/* Grid Perspective */}
+      <div className="fixed inset-0 z-[-5] pointer-events-none opacity-[0.04]">
+        <div className="absolute inset-0" style={{
+          backgroundImage: `linear-gradient(${isLight ? 'rgba(14, 165, 233, 0.3)' : 'rgba(6, 182, 212, 0.5)'} 1px, transparent 1px), linear-gradient(90deg, ${isLight ? 'rgba(14, 165, 233, 0.3)' : 'rgba(6, 182, 212, 0.5)'} 1px, transparent 1px)`,
+          backgroundSize: '80px 80px',
+          backgroundPosition: 'center center',
+          transform: 'perspective(600px) rotateX(60deg) scale(2)',
+          transformOrigin: 'center top',
+        }} />
+      </div>
+
+      {/* Nebula Awan - Light Mode */}
+      {isLight && (
+        <>
+          <div className="fixed top-[-20%] left-[-10%] w-[60%] h-[60%] rounded-full bg-gradient-to-r from-teal-200/10 via-sky-200/10 to-purple-200/10 blur-[120px] pointer-events-none z-[-6]"></div>
+          <div className="fixed bottom-[-20%] right-[-10%] w-[50%] h-[50%] rounded-full bg-gradient-to-r from-blue-200/10 via-indigo-200/10 to-pink-200/10 blur-[100px] pointer-events-none z-[-6]"></div>
+          <div className="fixed top-[30%] right-[20%] w-[30%] h-[30%] rounded-full bg-gradient-to-r from-cyan-200/5 via-sky-200/5 to-transparent blur-[80px] pointer-events-none z-[-6]"></div>
+        </>
+      )}
+
+      {/* Horizontal scan line */}
+      <div className="fixed inset-0 z-[-4] pointer-events-none overflow-hidden">
+        <div className={`absolute inset-0 h-1/3 animate-scan ${
+          isLight ? 'bg-gradient-to-b from-transparent via-sky-400/[0.03] to-transparent' : 'bg-gradient-to-b from-transparent via-cyber-neon/[0.02] to-transparent'
+        }`}></div>
+      </div>
+
+      {/* Vignette */}
+      <div className="fixed inset-0 z-[-3] pointer-events-none" style={{
+        background: isLight ? 'radial-gradient(ellipse at center, transparent 60%, rgba(248, 250, 252, 0.3) 100%)' : 'radial-gradient(ellipse at center, transparent 60%, rgba(3, 7, 18, 0.8) 100%)',
+      }} />
+
+      {/* Partikel Bintang - Light Mode */}
+      {isLight && (
+        <div className="fixed inset-0 z-[-2] pointer-events-none">
+          {[...Array(30)].map((_, i) => (
+            <div key={i} className="absolute rounded-full bg-slate-300/40" style={{
+              width: `${Math.random() * 2 + 1}px`,
+              height: `${Math.random() * 2 + 1}px`,
+              top: `${Math.random() * 100}%`,
+              left: `${Math.random() * 100}%`,
+              animation: `twinkle ${Math.random() * 3 + 2}s ease-in-out infinite`,
+              animationDelay: `${Math.random() * 3}s`,
+            }} />
+          ))}
+        </div>
+      )}
+    </>
+  );
+} 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\components\ui\GlassCard.jsx 
+============================== 
+ 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\components\ui\Navbar.jsx 
+============================== 
+import { useState, useEffect } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
+import { useAdmin } from '../../contexts/AdminContext';
+
+const navItems = [
+  { label: 'Home', href: '#hero' },
+  { label: 'About', href: '#about' },
+  { label: 'Skills', href: '#skills' },
+  { label: 'Projects', href: '#projects' },
+  { label: 'Journey', href: '#journey' },
+];
+
+export default function Navbar() {
+  const [scrolled, setScrolled] = useState(false);
+  const [active, setActive] = useState('Home');
+  const [mobileOpen, setMobileOpen] = useState(false);
+  const { theme, setTheme } = useAdmin();
+  const isLight = theme === 'light';
+
+  useEffect(() => {
+    const handleScroll = () => setScrolled(window.scrollY > 50);
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  const toggleTheme = () => setTheme(isLight ? 'dark' : 'light');
+
+  return (
+    <motion.nav
+      initial={{ y: -100 }}
+      animate={{ y: 0 }}
+      transition={{ duration: 0.5 }}
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
+        scrolled
+          ? isLight 
+            ? 'bg-white/80 backdrop-blur-xl border-b border-slate-200 shadow-lg shadow-slate-200/50'
+            : 'bg-cyber-bg/90 backdrop-blur-xl border-b border-white/10 shadow-lg shadow-black/20'
+          : 'bg-transparent'
+      }`}
+    >
+      <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+        <a href="#hero" className={`font-mono font-bold text-xl tracking-widest neon-text hover:scale-105 transition-transform ${
+          isLight ? 'text-sky-500' : 'text-cyber-neon'
+        }`}>&lt;RASYA /&gt;</a>
+
+        <div className="hidden md:flex items-center gap-1">
+          {navItems.map((item) => (
+            <a key={item.label} href={item.href} onClick={() => setActive(item.label)}
+              className={`relative px-4 py-2 text-sm font-mono tracking-wider transition-all duration-300 rounded-lg ${
+                active === item.label
+                  ? isLight ? 'text-sky-500 bg-sky-50' : 'text-cyber-neon bg-cyber-neon/10'
+                  : isLight ? 'text-slate-500 hover:text-slate-800 hover:bg-slate-50' : 'text-gray-400 hover:text-white hover:bg-white/5'
+              }`}>
+              {item.label}
+              {active === item.label && (
+                <motion.div layoutId="activeTab" className={`absolute bottom-0 left-0 right-0 h-0.5 ${isLight ? 'bg-sky-500' : 'bg-cyber-neon'}`}
+                  transition={{ type: 'spring', stiffness: 500, damping: 30 }} />
+              )}
+            </a>
+          ))}
+          <button onClick={toggleTheme} className={`ml-3 px-3 py-2 rounded-xl text-sm font-mono transition-all ${
+            isLight ? 'bg-slate-100 text-slate-600 hover:bg-slate-200' : 'bg-white/5 text-gray-400 hover:bg-white/10 hover:text-white'
+          }`} title={isLight ? 'Switch to Dark' : 'Switch to Light'}>
+            {isLight ? '☀️' : '🌙'}
+          </button>
+        </div>
+
+        <div className="flex items-center gap-2 md:hidden">
+          <button onClick={toggleTheme} className="p-2 text-lg">{isLight ? '☀️' : '🌙'}</button>
+          <button onClick={() => setMobileOpen(!mobileOpen)} className={`p-2 ${isLight ? 'text-slate-700' : 'text-white'}`}>
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-6 h-6">
+              <path strokeLinecap="round" strokeLinejoin="round" d={mobileOpen ? "M6 18L18 6M6 6l12 12" : "M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"} />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <AnimatePresence>
+        {mobileOpen && (
+          <motion.div initial={{ opacity: 0, height: 0 }} animate={{ opacity: 1, height: 'auto' }} exit={{ opacity: 0, height: 0 }}
+            className={`md:hidden backdrop-blur-xl border-b ${isLight ? 'bg-white/95 border-slate-200' : 'bg-cyber-bg/95 border-white/10'}`}>
+            {navItems.map((item) => (
+              <a key={item.label} href={item.href} onClick={() => { setActive(item.label); setMobileOpen(false); }}
+                className={`block px-6 py-3 text-sm font-mono tracking-wider transition-all ${
+                  active === item.label
+                    ? isLight ? 'text-sky-500 bg-sky-50' : 'text-cyber-neon bg-cyber-neon/10'
+                    : isLight ? 'text-slate-500 hover:text-slate-800 hover:bg-slate-50' : 'text-gray-400 hover:text-white hover:bg-white/5'
+                }`}>{item.label}</a>
+            ))}
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </motion.nav>
+  );
+} 
+ 
+============================== 
+FILE: E:\RASYA BELAJAR CODING\rasya-portfolio\src\contexts\AdminContext.jsx 
+============================== 
+import { createContext, useContext, useState, useEffect } from 'react';
+
+const defaultData = {
+  hero: {
+    greeting: "Hello World, I am",
+    name: "Moch Rasya",
+    lastName: "Irgiawan",
+    title: "Informatics Engineering Student • UIN Malang",
+    description: "Crafting digital experiences through code. Specialized in Flutter, Laravel, and Full-Stack Development.",
+    highlight1: "Flutter",
+    highlight2: "Laravel",
+    highlight3: "Full-Stack Development",
+    button1: "VIEW PROJECTS",
+    button2: "DOWNLOAD CV",
+    cvLink: "/CV-Moch-Rasya-Irgiawan.pdf",
+    heroMode: "3d"
+  },
+  about: {
+    title: "About Me",
+    description: "Informatics Engineering student (4th semester) at UIN Maulana Malik Ibrahim Malang with hands-on experience in developing and maintaining web and mobile applications. Skilled in UI implementation, responsive design, backend development, and Agile team collaboration.",
+    educationTitle: "Informatics Engineering",
+    educationDesc: "UIN Malang • 2024 - Present",
+    educationGpa: "GPA: 3.73",
+    experienceTitle: "Software Developer Intern",
+    experienceDesc: "Jobnation.id • Nov 2025 - Mar 2026",
+    experienceExtra: "Full-Stack Cohort • Dicing x DBS",
+    achievement1: "Runner-Up IT Incubation Program",
+    achievement2: "BNSP Certified • Coding Camp by RevoU",
+    achievement3: "Scholarship Awardee Dicing x DBS",
+    stat1Value: "10+", stat1Label: "Projects",
+    stat2Value: "4", stat2Label: "Certifications",
+    stat3Value: "3.73", stat3Label: "GPA",
+    stat4Value: "2+ yrs", stat4Label: "Experience"
+  },
+  footer: {
+    title: "GET IN TOUCH",
+    email: "rasyairgi20@gmail.com",
+    linkedin: "https://id.linkedin.com/in/rasyairgiawan",
+    github: "https://github.com/Rasyairgiawan",
+    whatsapp: "https://wa.me/6285735828392",
+    copyright: "© 2026 Moch Rasya Irgiawan • Built with React & Three.js"
+  }
+};
+
+const defaultArrays = {
+  skills: [
+    { title: "Core", icon: "⚡", skills: ["App Development", "UI Implementation", "Responsive Design", "UI Maintenance"] },
+    { title: "Programming", icon: "</>", skills: ["Flutter (Dart)", "Laravel (PHP)", "JavaScript", "Java", "Python"] },
+    { title: "Database", icon: "🗄️", skills: ["MySQL", "Firebase", "REST API"] },
+    { title: "Tools", icon: "🛠️", skills: ["Git/GitHub", "Trello", "Figma", "Agile/Scrum"] }
+  ],
+  projects: [
+    { title: "Smart Screening System (ATS)", tech: "Flutter, Firebase, REST API", desc: "Rule-based CV screening system with scoring logic.", type: "Final Project", gradient: "from-cyber-neon to-blue-500", codeLink: "https://github.com/Rasyairgiawan", demoLink: "" },
+    { title: "POS Flutter App", tech: "Flutter, Dart, Firebase, Bluetooth", desc: "Cashier app with Bluetooth printer integration.", type: "Mobile App", gradient: "from-green-400 to-cyber-neon", codeLink: "https://github.com/Rasyairgiawan", demoLink: "" },
+    { title: "Link.id - Web Platform", tech: "Laravel, PHP, MySQL, Blade", desc: "Web platform with auth & CRUD features.", type: "Full-Stack Web", gradient: "from-orange-400 to-red-500", codeLink: "https://github.com/Rasyairgiawan", demoLink: "" },
+    { title: "Merceuk (E-Commerce)", tech: "Flutter, Figma, UI/UX", desc: "Figma to code implementation.", type: "UI Implementation", gradient: "from-purple-400 to-pink-500", codeLink: "https://github.com/Rasyairgiawan", demoLink: "" },
+    { title: "Teaching Journal System", tech: "Figma, UI/UX, Prototyping", desc: "UI/UX design prototype.", type: "UI/UX Design", gradient: "from-yellow-400 to-orange-500", codeLink: "https://github.com/Rasyairgiawan", demoLink: "" },
+    { title: "Career Page - Jobnation.id", tech: "Laravel, Blade, MySQL, GitHub", desc: "Maintained website UI & career page features.", type: "Professional Work", gradient: "from-blue-400 to-cyber-neon", codeLink: "https://github.com/Rasyairgiawan", demoLink: "" }
+  ],
+  milestones: [
+    { year: "2023", title: "SMK Negeri 2 Malang", desc: "Graduated Computer Network Engineering • GPA: 85.82", icon: "🎓", color: "from-cyber-neon to-blue-500" },
+    { year: "2023", title: "Intern - PT Universal Big Data", desc: "Dashboard development using Flutter & REST API", icon: "💼", color: "from-purple-500 to-pink-500" },
+    { year: "2024", title: "UIN Maulana Malik Ibrahim", desc: "Started Informatics Engineering • GPA: 3.73", icon: "🎓", color: "from-green-400 to-cyber-neon" },
+    { year: "2025-2026", title: "Software Developer Intern", desc: "Jobnation.id • Agile/Scrum • Score: 83.5", icon: "💼", color: "from-orange-500 to-red-500" },
+    { year: "2026", title: "Full-Stack Cohort", desc: "Dicing x DBS Scholarship Awardee", icon: "🚀", color: "from-cyber-neon to-purple-500" }
+  ],
+  certifications: [
+    { title: "BNSP Computer Networking (Level II)", valid: "Valid until 2027" },
+    { title: "Coding Camp by RevoU - Front-End", valid: "" },
+    { title: "AI Coding Buddy - Dicing Indonesia", valid: "" },
+    { title: "Runner-Up IT Incubation Program", valid: "UIN Malang" }
+  ],
+  texts: {
+    skillsTitle: "Tech",
+    skillsSubtitle: "WHAT I USE",
+    skillsStackWord: "Stack",
+    projectsTitle: "Featured",
+    projectsSubtitle: "MY WORK",
+    projectsProjectWord: "Projects",
+    projectsGithub: "https://github.com/Rasyairgiawan",
+    timelineTitle: "My",
+    timelineSubtitle: "THE PATH",
+    timelineJourneyWord: "Journey"
+  }
+};
+
+const AdminContext = createContext(null);
+
+export function AdminProvider({ children }) {
+  const [isAdmin, setIsAdmin] = useState(false);
+
+  // Theme state
+  const [theme, setTheme] = useState(() => {
+    try { return localStorage.getItem('portfolio-theme') || 'dark'; } catch (e) { return 'dark'; }
+  });
+
+  const [hero, setHero] = useState(() => {
+    try { const saved = localStorage.getItem('admin-hero'); return saved ? JSON.parse(saved) : defaultData.hero; } catch (e) { return defaultData.hero; }
+  });
+  
+  const [about, setAbout] = useState(() => {
+    try { const saved = localStorage.getItem('admin-about'); return saved ? JSON.parse(saved) : defaultData.about; } catch (e) { return defaultData.about; }
+  });
+  
+  const [footer, setFooter] = useState(() => {
+    try { const saved = localStorage.getItem('admin-footer'); return saved ? JSON.parse(saved) : defaultData.footer; } catch (e) { return defaultData.footer; }
+  });
+  
+  const [skills, setSkills] = useState(() => {
+    try { const saved = localStorage.getItem('admin-skills'); return saved ? JSON.parse(saved) : defaultArrays.skills; } catch (e) { return defaultArrays.skills; }
+  });
+  
+  const [projects, setProjects] = useState(() => {
+    try { const saved = localStorage.getItem('admin-projects'); return saved ? JSON.parse(saved) : defaultArrays.projects; } catch (e) { return defaultArrays.projects; }
+  });
+  
+  const [milestones, setMilestones] = useState(() => {
+    try { const saved = localStorage.getItem('admin-milestones'); return saved ? JSON.parse(saved) : defaultArrays.milestones; } catch (e) { return defaultArrays.milestones; }
+  });
+  
+  const [certifications, setCertifications] = useState(() => {
+    try { const saved = localStorage.getItem('admin-certifications'); return saved ? JSON.parse(saved) : defaultArrays.certifications; } catch (e) { return defaultArrays.certifications; }
+  });
+  
+  const [texts, setTexts] = useState(() => {
+    try { const saved = localStorage.getItem('admin-texts'); return saved ? JSON.parse(saved) : defaultArrays.texts; } catch (e) { return defaultArrays.texts; }
+  });
+
+  // Auto-save
+  useEffect(() => { localStorage.setItem('portfolio-theme', theme); }, [theme]);
+  useEffect(() => { localStorage.setItem('admin-hero', JSON.stringify(hero)); }, [hero]);
+  useEffect(() => { localStorage.setItem('admin-about', JSON.stringify(about)); }, [about]);
+  useEffect(() => { localStorage.setItem('admin-footer', JSON.stringify(footer)); }, [footer]);
+  useEffect(() => { localStorage.setItem('admin-skills', JSON.stringify(skills)); }, [skills]);
+  useEffect(() => { localStorage.setItem('admin-projects', JSON.stringify(projects)); }, [projects]);
+  useEffect(() => { localStorage.setItem('admin-milestones', JSON.stringify(milestones)); }, [milestones]);
+  useEffect(() => { localStorage.setItem('admin-certifications', JSON.stringify(certifications)); }, [certifications]);
+  useEffect(() => { localStorage.setItem('admin-texts', JSON.stringify(texts)); }, [texts]);
+
+  // Update html class saat theme berubah
+  useEffect(() => {
+    if (theme === 'light') {
+      document.documentElement.classList.add('light');
+    } else {
+      document.documentElement.classList.remove('light');
+    }
+  }, [theme]);
+
+  const login = (password) => {
+    if (password === 'rasya2026') { setIsAdmin(true); return true; }
+    return false;
+  };
+  
+  const logout = () => setIsAdmin(false);
+
+  const resetAll = () => {
+    if (window.confirm('Reset ALL data to default?')) {
+      setTheme('dark');
+      setHero(defaultData.hero);
+      setAbout(defaultData.about);
+      setFooter(defaultData.footer);
+      setSkills(defaultArrays.skills);
+      setProjects(defaultArrays.projects);
+      setMilestones(defaultArrays.milestones);
+      setCertifications(defaultArrays.certifications);
+      setTexts(defaultArrays.texts);
+    }
+  };
+
+  const value = {
+    isAdmin, login, logout, resetAll,
+    theme, setTheme,
+    hero, setHero,
+    about, setAbout,
+    footer, setFooter,
+    skills, setSkills,
+    projects, setProjects,
+    milestones, setMilestones,
+    certifications, setCertifications,
+    texts, setTexts
+  };
+
+  return <AdminContext.Provider value={value}>{children}</AdminContext.Provider>;
+}
+
+export function useAdmin() {
+  const context = useContext(AdminContext);
+  if (!context) throw new Error('useAdmin must be used within AdminProvider');
+  return context;
+} 
+ 
